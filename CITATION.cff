@@ -8,5 +8,6 @@ authors:
     affiliation: "Department of Neurology, Kangdong Sacred Heart Hospital, College of Medicine, Hallym University"
 license: MIT
 repository-code: "https://github.com/Whanggu/CTS-connective-tissue-coloc"
+doi: "10.5281/zenodo.24968178"
 version: "1.0.0"
 date-released: "2026-12-08"

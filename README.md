@@ -1,5 +1,7 @@
 # CTS nerve vs connective-tissue colocalization
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24968178.svg)](https://doi.org/10.5281/zenodo.24968178)
+
 Code and results for **"Carpal tunnel syndrome risk loci act through gene expression in connective tissue rather than sensory neurons: a two-cohort colocalization study"** (Jong Seok Bae, Kangdong Sacred Heart Hospital, Hallym University).
 
 Sixty-six non-MHC carpal tunnel syndrome (CTS) GWAS loci from FinnGen release 12 are colocalized (coloc ABF) and tested by SMR against cis-eQTL from 13 eQTL Catalogue datasets (tibial nerve, iPSC-derived sensory neurons, two fibroblast panels, synovium, cartilage, skin, adipose, artery, muscle, thyroid, blood). Colocalizing pairs are replicated in an independent UK Biobank GWAS and selected pairs are fine-mapped with SuSiE-coloc.

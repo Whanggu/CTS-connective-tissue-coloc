@@ -1,0 +1,2364 @@
+gene_id	symbol	name	type_of_gene
+ENSG00000000971	CFH	complement factor H	protein-coding
+ENSG00000001617	SEMA3F	semaphorin 3F	protein-coding
+ENSG00000002330	BAD	BCL2 associated agonist of cell death	protein-coding
+ENSG00000002746	HECW1	HECT, C2 and WW domain containing E3 ubiquitin protein ligase 1	protein-coding
+ENSG00000002933	TMEM176A	transmembrane protein 176A	protein-coding
+ENSG00000003249	DBNDD1	dysbindin domain containing 1	protein-coding
+ENSG00000003756	RBM5	RNA binding motif protein 5	protein-coding
+ENSG00000004534	RBM6	RNA binding motif protein 6	protein-coding
+ENSG00000004799	PDK4	pyruvate dehydrogenase kinase 4	protein-coding
+ENSG00000004838	ZMYND10	zinc finger MYND-type containing 10	protein-coding
+ENSG00000004864	SLC25A13	solute carrier family 25 member 13	protein-coding
+ENSG00000005421	PON1	paraoxonase 1	protein-coding
+ENSG00000005981	ASB4	ankyrin repeat and SOCS box containing 4	protein-coding
+ENSG00000006607	FARP2	FERM, ARH/RhoGEF and pleckstrin domain protein 2	protein-coding
+ENSG00000007402	CACNA2D2	calcium voltage-gated channel auxiliary subunit alpha2delta 2	protein-coding
+ENSG00000008300	CELSR3	cadherin EGF LAG seven-pass G-type receptor 3	protein-coding
+ENSG00000010256	UQCRC1	ubiquinol-cytochrome c reductase core protein 1	protein-coding
+ENSG00000011114	BTBD7	BTB domain containing 7	protein-coding
+ENSG00000011454	RABGAP1	RAB GTPase activating protein 1	protein-coding
+ENSG00000012171	SEMA3B	semaphorin 3B	protein-coding
+ENSG00000012822	CALCOCO1	calcium binding and coiled-coil domain 1	protein-coding
+ENSG00000012963	UBR7	ubiquitin protein ligase E3 component n-recognin 7	protein-coding
+ENSG00000013374	NUB1	negative regulator of ubiquitin like proteins 1	protein-coding
+ENSG00000014138	POLA2	DNA polymerase alpha 2, accessory subunit	protein-coding
+ENSG00000014164	ZC3H3	zinc finger CCCH-type containing 3	protein-coding
+ENSG00000014216	CAPN1	calpain 1	protein-coding
+ENSG00000014914	MTMR11	myotubularin related protein 11	protein-coding
+ENSG00000015413	DPEP1	dipeptidase 1	protein-coding
+ENSG00000015520	NPC1L1	NPC1 like intracellular cholesterol transporter 1	protein-coding
+ENSG00000015676	NUDCD3	NudC domain containing 3	protein-coding
+ENSG00000018280	SLC11A1	solute carrier family 11 member 1	protein-coding
+ENSG00000018510	AGPS	alkylglycerone phosphate synthase	protein-coding
+ENSG00000018699	TTC27	tetratricopeptide repeat domain 27	protein-coding
+ENSG00000019995	ZRANB1	zinc finger RANBP2-type containing 1	protein-coding
+ENSG00000021574	SPAST	spastin	protein-coding
+ENSG00000023902	PLEKHO1	pleckstrin homology domain containing O1	protein-coding
+ENSG00000025434	NR1H3	nuclear receptor subfamily 1 group H member 3	protein-coding
+ENSG00000028839	TBPL1	TATA-box binding protein like 1	protein-coding
+ENSG00000030066	NUP160	nucleoporin 160	protein-coding
+ENSG00000032444	PNPLA6	patatin like domain 6, lysophospholipase	protein-coding
+ENSG00000033050	ABCF2	ATP binding cassette subfamily F member 2	protein-coding
+ENSG00000033100	CHPF2	chondroitin polymerizing factor 2	protein-coding
+ENSG00000035115	SH3YL1	SH3 and SYLF domain containing 1	protein-coding
+ENSG00000037241	RPL26L1	ribosomal protein L26 like 1	protein-coding
+ENSG00000037965	HOXC8	homeobox C8	protein-coding
+ENSG00000038219	BOD1L1	biorientation of chromosomes in cell division 1 like 1	protein-coding
+ENSG00000040933	INPP4A	inositol polyphosphate-4-phosphatase type I A	protein-coding
+ENSG00000043462	LCP2	lymphocyte cytosolic protein 2	protein-coding
+ENSG00000044574	HSPA5	heat shock protein family A (Hsp70) member 5	protein-coding
+ENSG00000047315	POLR2B	RNA polymerase II subunit B	protein-coding
+ENSG00000049239	H6PD	hexose-6-phosphate dehydrogenase/glucose 1-dehydrogenase	protein-coding
+ENSG00000049323	LTBP1	latent transforming growth factor beta binding protein 1	protein-coding
+ENSG00000051523	CYBA	cytochrome b-245 alpha chain	protein-coding
+ENSG00000054523	KIF1B	kinesin family member 1B	protein-coding
+ENSG00000055118	KCNH2	potassium voltage-gated channel subfamily H member 2	protein-coding
+ENSG00000055813	CCDC85A	coiled-coil domain containing 85A	protein-coding
+ENSG00000056586	RC3H2	ring finger and CCCH-type domains 2	protein-coding
+ENSG00000057608	GDI2	GDP dissociation inhibitor 2	protein-coding
+ENSG00000058404	CAMK2B	calcium/calmodulin dependent protein kinase II beta	protein-coding
+ENSG00000058729	RIOK2	RIO kinase 2	protein-coding
+ENSG00000060718	COL11A1	collagen type XI alpha 1 chain	protein-coding
+ENSG00000061455	PRDM6	PR/SET domain 6	protein-coding
+ENSG00000062582	MRPS24	mitochondrial ribosomal protein S24	protein-coding
+ENSG00000063046	EIF4B	eukaryotic translation initiation factor 4B	protein-coding
+ENSG00000063660	GPC1	glypican 1	protein-coding
+ENSG00000064651	SLC12A2	solute carrier family 12 member 2	protein-coding
+ENSG00000064652	SNX24	sorting nexin 24	protein-coding
+ENSG00000064692	SNCAIP	synuclein alpha interacting protein	protein-coding
+ENSG00000065154	OAT	ornithine aminotransferase	protein-coding
+ENSG00000065609	SNAP91	synaptosome associated protein 91	protein-coding
+ENSG00000065615	CYB5R4	cytochrome b5 reductase 4	protein-coding
+ENSG00000065989	PDE4A	phosphodiesterase 4A	protein-coding
+ENSG00000066044	ELAVL1	ELAV like RNA binding protein 1	protein-coding
+ENSG00000066336	SPI1	Spi-1 proto-oncogene	protein-coding
+ENSG00000066382	MPPED2	metallophosphoesterase domain containing 2	protein-coding
+ENSG00000066583	ISOC1	isochorismatase domain containing 1	protein-coding
+ENSG00000067082	KLF6	KLF transcription factor 6	protein-coding
+ENSG00000067141	NEO1	neogenin 1	protein-coding
+ENSG00000067221	STOML1	stomatin like 1	protein-coding
+ENSG00000067533	RRP15	ribosomal RNA processing 15 homolog	protein-coding
+ENSG00000067560	RHOA	ras homolog family member A	protein-coding
+ENSG00000068001	HYAL2	hyaluronidase 2	protein-coding
+ENSG00000068028	RASSF1	Ras association domain family member 1	protein-coding
+ENSG00000068305	MEF2A	myocyte enhancer factor 2A	protein-coding
+ENSG00000068745	IP6K2	inositol hexakisphosphate kinase 2	protein-coding
+ENSG00000068831	RASGRP2	RAS guanyl releasing protein 2	protein-coding
+ENSG00000068971	PPP2R5B	protein phosphatase 2 regulatory subunit B'beta	protein-coding
+ENSG00000068976	PYGM	glycogen phosphorylase, muscle associated	protein-coding
+ENSG00000069849	ATP1B3	ATPase Na+/K+ transporting subunit beta 3	protein-coding
+ENSG00000071051	NCK2	NCK adaptor protein 2	protein-coding
+ENSG00000071073	MGAT4A	alpha-1,3-mannosyl-glycoprotein 4-beta-N-acetylglucosaminyltransferase A	protein-coding
+ENSG00000071082	RPL31	ribosomal protein L31	protein-coding
+ENSG00000071894	CPSF1	cleavage and polyadenylation specific factor 1	protein-coding
+ENSG00000072786	STK10	serine/threonine kinase 10	protein-coding
+ENSG00000072803	FBXW11	F-box and WD repeat domain containing 11	protein-coding
+ENSG00000074582	BCS1L	BCS1 ubiquinol-cytochrome c reductase complex chaperone	protein-coding
+ENSG00000074800	ENO1	enolase 1	protein-coding
+ENSG00000075399	VPS9D1	VPS9 domain containing 1	protein-coding
+ENSG00000076662	ICAM3	intercellular adhesion molecule 3	protein-coding
+ENSG00000076924	XAB2	XPA binding protein 2	protein-coding
+ENSG00000076944	STXBP2	syntaxin binding protein 2	protein-coding
+ENSG00000076984	MAP2K7	mitogen-activated protein kinase kinase 7	protein-coding
+ENSG00000077616	NAALAD2	N-acetylated alpha-linked acidic dipeptidase 2	protein-coding
+ENSG00000078967	UBE2D4	ubiquitin conjugating enzyme E2 D4	protein-coding
+ENSG00000079246	XRCC5	X-ray repair cross complementing 5	protein-coding
+ENSG00000079308	TNS1	tensin 1	protein-coding
+ENSG00000079805	DNM2	dynamin 2	protein-coding
+ENSG00000079931	MOXD1	monooxygenase DBH like 1	protein-coding
+ENSG00000079950	STX7	syntaxin 7	protein-coding
+ENSG00000079999	KEAP1	kelch like ECH associated protein 1	protein-coding
+ENSG00000080511	RDH8	retinol dehydrogenase 8	protein-coding
+ENSG00000080573	COL5A3	collagen type V alpha 3 chain	protein-coding
+ENSG00000081237	PTPRC	protein tyrosine phosphatase receptor type C	protein-coding
+ENSG00000081692	JMJD4	jumonji domain containing 4	protein-coding
+ENSG00000082014	SMARCD3	SWI/SNF related BAF chromatin remodeling complex subunit D3	protein-coding
+ENSG00000082438	COBLL1	cordon-bleu WH2 repeat protein like 1	protein-coding
+ENSG00000084092	NOA1	nitric oxide associated 1	protein-coding
+ENSG00000084093	REST	RE1 silencing transcription factor	protein-coding
+ENSG00000085265	FCN1	ficolin 1	protein-coding
+ENSG00000085760	MTIF2	mitochondrial translational initiation factor 2	protein-coding
+ENSG00000086991	NOX4	NADPH oxidase 4	protein-coding
+ENSG00000087008	ACOX3	acyl-CoA oxidase 3, pristanoyl	protein-coding
+ENSG00000087365	SF3B2	splicing factor 3b subunit 2	protein-coding
+ENSG00000088538	DOCK3	dedicator of cytokinesis 3	protein-coding
+ENSG00000088543	C3orf18	chromosome 3 open reading frame 18	protein-coding
+ENSG00000088766	CRLS1	cardiolipin synthase 1	protein-coding
+ENSG00000089195	TRMT6	tRNA methyltransferase 6 non-catalytic subunit	protein-coding
+ENSG00000089199	CHGB	chromogranin B	protein-coding
+ENSG00000089723	OTUB2	OTU deubiquitinase, ubiquitin aldehyde binding 2	protein-coding
+ENSG00000089737	DDX24	DEAD-box helicase 24	protein-coding
+ENSG00000089876	DHX32	DEAH-box helicase 32 (putative)	protein-coding
+ENSG00000090339	ICAM1	intercellular adhesion molecule 1	protein-coding
+ENSG00000090659	CD209	CD209 molecule	protein-coding
+ENSG00000090661	CERS4	ceramide synthase 4	protein-coding
+ENSG00000090674	MCOLN1	mucolipin TRP cation channel 1	protein-coding
+ENSG00000090989	EXOC1	exocyst complex component 1	protein-coding
+ENSG00000091106	NLRC4	NLR family CARD domain containing 4	protein-coding
+ENSG00000091317	CMTM6	CKLF like MARVEL transmembrane domain containing 6	protein-coding
+ENSG00000092969	TGFB2	transforming growth factor beta 2	protein-coding
+ENSG00000092978	GPATCH2	G-patch domain containing 2	protein-coding
+ENSG00000094755	GABRP	gamma-aminobutyric acid type A receptor subunit pi	protein-coding
+ENSG00000094914	AAAS	aladin WD repeat nucleoporin	protein-coding
+ENSG00000094916	CBX5	chromobox 5	protein-coding
+ENSG00000095370	SH2D3C	SH2 domain containing 3C	protein-coding
+ENSG00000099203	TMED1	transmembrane p24 trafficking protein 1	protein-coding
+ENSG00000099783	HNRNPM	heterogeneous nuclear ribonucleoprotein M	protein-coding
+ENSG00000099785	MARCHF2	membrane associated ring-CH-type finger 2	protein-coding
+ENSG00000099810	MTAP	methylthioadenosine phosphorylase	protein-coding
+ENSG00000100055	CYTH4	cytohesin 4	protein-coding
+ENSG00000100060	MFNG	MFNG O-fucosylpeptide 3-beta-N-acetylglucosaminyltransferase	protein-coding
+ENSG00000100065	CARD10	caspase recruitment domain family member 10	protein-coding
+ENSG00000100079	LGALS2	galectin 2	protein-coding
+ENSG00000100083	GGA1	golgi associated, gamma adaptin ear containing, ARF binding protein 1	protein-coding
+ENSG00000100092	SH3BP1	SH3 domain binding protein 1	protein-coding
+ENSG00000100097	LGALS1	galectin 1	protein-coding
+ENSG00000100106	TRIOBP	TRIO and F-actin binding protein	protein-coding
+ENSG00000100116	GCAT	glycine C-acetyltransferase	protein-coding
+ENSG00000100124	ANKRD54	ankyrin repeat domain 54	protein-coding
+ENSG00000100129	EIF3L	eukaryotic translation initiation factor 3 subunit L	protein-coding
+ENSG00000100138	SNU13	small nuclear ribonucleoprotein 13	protein-coding
+ENSG00000100139	MICALL1	MICAL like 1	protein-coding
+ENSG00000100142	POLR2F	RNA polymerase II, I and III subunit F	protein-coding
+ENSG00000100146	SOX10	SRY-box transcription factor 10	protein-coding
+ENSG00000100147	CCDC134	coiled-coil domain containing 134	protein-coding
+ENSG00000100151	PICK1	protein interacting with PRKCA 1	protein-coding
+ENSG00000100156	SLC16A8	solute carrier family 16 member 8	protein-coding
+ENSG00000100162	CENPM	centromere protein M	protein-coding
+ENSG00000100167	SEPTIN3	septin 3	protein-coding
+ENSG00000100196	KDELR3	KDEL endoplasmic reticulum protein retention receptor 3	protein-coding
+ENSG00000100197	CYP2D6	cytochrome P450 family 2 subfamily D member 6 (gene/pseudogene)	protein-coding
+ENSG00000100201	DDX17	DEAD-box helicase 17	protein-coding
+ENSG00000100206	DMC1	DNA meiotic recombinase 1	protein-coding
+ENSG00000100207	TCF20	transcription factor 20	protein-coding
+ENSG00000100211	CBY1	chibby 1, beta catenin antagonist	protein-coding
+ENSG00000100216	TOMM22	translocase of outer mitochondrial membrane 22	protein-coding
+ENSG00000100221	JOSD1	Josephin domain containing 1	protein-coding
+ENSG00000100226	GTPBP1	GTP binding protein 1	protein-coding
+ENSG00000100227	POLDIP3	DNA polymerase delta interacting protein 3	protein-coding
+ENSG00000100242	SUN2	Sad1 and UNC84 domain containing 2	protein-coding
+ENSG00000100243	CYB5R3	cytochrome b5 reductase 3	protein-coding
+ENSG00000100246	DNAL4	dynein axonemal light chain 4	protein-coding
+ENSG00000100266	PACSIN2	protein kinase C and casein kinase substrate in neurons 2	protein-coding
+ENSG00000100271	TTLL1	TTL family tubulin polyglutamylase complex subunit L1	protein-coding
+ENSG00000100290	BIK	BCL2 interacting killer	protein-coding
+ENSG00000100294	MCAT	malonyl-CoA-acyl carrier protein transacylase	protein-coding
+ENSG00000100298	APOBEC3H	apolipoprotein B mRNA editing enzyme catalytic subunit 3H	protein-coding
+ENSG00000100300	TSPO	translocator protein	protein-coding
+ENSG00000100304	TTLL12	tubulin tyrosine ligase like 12	protein-coding
+ENSG00000100307	CBX7	chromobox 7	protein-coding
+ENSG00000100311	PDGFB	platelet derived growth factor subunit B	protein-coding
+ENSG00000100316	RPL3	ribosomal protein L3	protein-coding
+ENSG00000100321	SYNGR1	synaptogyrin 1	protein-coding
+ENSG00000100324	TAB1	TGF-beta activated kinase 1 (MAP3K7) binding protein 1	protein-coding
+ENSG00000100335	MIEF1	mitochondrial elongation factor 1	protein-coding
+ENSG00000100346	CACNA1I	calcium voltage-gated channel subunit alpha1 I	protein-coding
+ENSG00000100351	GRAP2	GRB2 related adaptor protein 2	protein-coding
+ENSG00000100354	TNRC6B	trinucleotide repeat containing adaptor 6B	protein-coding
+ENSG00000100359	SGSM3	small G protein signaling modulator 3	protein-coding
+ENSG00000100360	IFT27	intraflagellar transport 27	protein-coding
+ENSG00000100362	PVALB	parvalbumin	protein-coding
+ENSG00000100365	NCF4	neutrophil cytosolic factor 4	protein-coding
+ENSG00000100368	CSF2RB	colony stimulating factor 2 receptor subunit beta	protein-coding
+ENSG00000100372	SLC25A17	solute carrier family 25 member 17	protein-coding
+ENSG00000100379	KCTD17	potassium channel tetramerization domain containing 17	protein-coding
+ENSG00000100380	ST13	ST13 Hsp70 interacting protein	protein-coding
+ENSG00000100385	IL2RB	interleukin 2 receptor subunit beta	protein-coding
+ENSG00000100387	RBX1	ring-box 1	protein-coding
+ENSG00000100393	EP300	EP300 lysine acetyltransferase	protein-coding
+ENSG00000100395	L3MBTL2	L3MBTL histone methyl-lysine binding protein 2	protein-coding
+ENSG00000100399	CHADL	chondroadherin like	protein-coding
+ENSG00000100401	RANGAP1	Ran GTPase activating protein 1	protein-coding
+ENSG00000100403	ZC3H7B	zinc finger CCCH-type containing 7B	protein-coding
+ENSG00000100410	PHF5A	PHD finger protein 5A	protein-coding
+ENSG00000100412	ACO2	aconitase 2	protein-coding
+ENSG00000100413	POLR3H	RNA polymerase III subunit H	protein-coding
+ENSG00000100417	PMM1	phosphomannomutase 1	protein-coding
+ENSG00000100418	DESI1	desumoylating isopeptidase 1	protein-coding
+ENSG00000100604	CHGA	chromogranin A	protein-coding
+ENSG00000100605	ITPK1	inositol-tetrakisphosphate 1-kinase	protein-coding
+ENSG00000100628	ASB2	ankyrin repeat and SOCS box containing 2	protein-coding
+ENSG00000100697	DICER1	dicer 1, ribonuclease III	protein-coding
+ENSG00000101311	FERMT1	FERM domain containing kindlin 1	protein-coding
+ENSG00000102575	ACP5	acid phosphatase 5, tartrate resistant	protein-coding
+ENSG00000103257	SLC7A5	solute carrier family 7 member 5	protein-coding
+ENSG00000103264	FBXO31	F-box protein 31	protein-coding
+ENSG00000103335	PIEZO1	piezo type mechanosensitive ion channel component 1 (Er blood group)	protein-coding
+ENSG00000103479	RBL2	RB transcriptional corepressor like 2	protein-coding
+ENSG00000103494	RPGRIP1L	RPGRIP1 like	protein-coding
+ENSG00000103653	CSK	C-terminal Src kinase	protein-coding
+ENSG00000103852	TTC23	tetratricopeptide repeat domain 23	protein-coding
+ENSG00000103855	CD276	CD276 molecule	protein-coding
+ENSG00000104518	GSDMD	gasdermin D	protein-coding
+ENSG00000104522	GFUS	GDP-L-fucose synthase	protein-coding
+ENSG00000104524	PYCR3	pyrroline-5-carboxylate reductase 3	protein-coding
+ENSG00000104529	EEF1D	eukaryotic translation elongation factor 1 delta	protein-coding
+ENSG00000104731	KLHDC4	kelch domain containing 4	protein-coding
+ENSG00000104880	ARHGEF18	Rho/Rac guanine nucleotide exchange factor 18	protein-coding
+ENSG00000104883	PEX11G	peroxisomal biogenesis factor 11 gamma	protein-coding
+ENSG00000104918	RETN	resistin	protein-coding
+ENSG00000104921	FCER2	Fc epsilon receptor II	protein-coding
+ENSG00000104976	SNAPC2	small nuclear RNA activating complex polypeptide 2	protein-coding
+ENSG00000104980	TIMM44	translocase of inner mitochondrial membrane 44	protein-coding
+ENSG00000105088	OLFM2	olfactomedin 2	protein-coding
+ENSG00000105364	MRPL4	mitochondrial ribosomal protein L4	protein-coding
+ENSG00000105376	ICAM5	intercellular adhesion molecule 5	protein-coding
+ENSG00000105397	TYK2	tyrosine kinase 2	protein-coding
+ENSG00000105401	CDC37	cell division cycle 37, HSP90 cochaperone	protein-coding
+ENSG00000105514	RAB3D	RAB3D, member RAS oncogene family	protein-coding
+ENSG00000105518	TMEM205	transmembrane protein 205	protein-coding
+ENSG00000105520	PLPPR2	phospholipid phosphatase related 2	protein-coding
+ENSG00000105825	TFPI2	tissue factor pathway inhibitor 2	protein-coding
+ENSG00000105829	BET1	Bet1 golgi vesicular membrane trafficking protein	protein-coding
+ENSG00000105852	PON3	paraoxonase 3	protein-coding
+ENSG00000105854	PON2	paraoxonase 2	protein-coding
+ENSG00000105953	OGDH	oxoglutarate dehydrogenase	protein-coding
+ENSG00000105968	H2AZ2	H2A.Z variant histone 2	protein-coding
+ENSG00000106479	ZNF862	zinc finger protein 862	protein-coding
+ENSG00000106511	MEOX2	mesenchyme homeobox 2	protein-coding
+ENSG00000106524	ANKMY2	ankyrin repeat and MYND domain containing 2	protein-coding
+ENSG00000106526	ACTR3C	actin related protein 3C	protein-coding
+ENSG00000106537	TSPAN13	tetraspanin 13	protein-coding
+ENSG00000106538	RARRES2	retinoic acid receptor responder 2	protein-coding
+ENSG00000106546	AHR	aryl hydrocarbon receptor	protein-coding
+ENSG00000106560	GIMAP2	GTPase, IMAP family member 2	protein-coding
+ENSG00000106565	TMEM176B	transmembrane protein 176B	protein-coding
+ENSG00000106571	GLI3	GLI family zinc finger 3	protein-coding
+ENSG00000106588	PSMA2	proteasome 20S subunit alpha 2	protein-coding
+ENSG00000106591	MRPL32	mitochondrial ribosomal protein L32	protein-coding
+ENSG00000106603	COA1	cytochrome c oxidase assembly factor 1	protein-coding
+ENSG00000106605	BLVRA	biliverdin reductase A	protein-coding
+ENSG00000106608	URGCP	upregulator of cell proliferation	protein-coding
+ENSG00000106615	RHEB	Ras homolog, mTORC1 binding	protein-coding
+ENSG00000106617	PRKAG2	protein kinase AMP-activated non-catalytic subunit gamma 2	protein-coding
+ENSG00000106624	AEBP1	AE binding protein 1	protein-coding
+ENSG00000106628	POLD2	DNA polymerase delta 2, accessory subunit	protein-coding
+ENSG00000106631	MYL7	myosin light chain 7	protein-coding
+ENSG00000106633	GCK	glucokinase	protein-coding
+ENSG00000106636	YKT6	YKT6 vesicular SNARE protein	protein-coding
+ENSG00000106976	DNM1	dynamin 1	protein-coding
+ENSG00000106991	ENG	endoglin	protein-coding
+ENSG00000106992	AK1	adenylate kinase 1	protein-coding
+ENSG00000107290	SETX	senataxin	protein-coding
+ENSG00000107902	LHPP	phospholysine phosphohistidine inorganic pyrophosphate phosphatase	protein-coding
+ENSG00000107938	EDRF1	erythroid differentiation regulatory factor 1	protein-coding
+ENSG00000107949	BCCIP	BRCA2 and CDKN1A interacting protein	protein-coding
+ENSG00000107951	MTPAP	mitochondrial poly(A) polymerase	protein-coding
+ENSG00000107968	MAP3K8	mitogen-activated protein kinase kinase kinase 8	protein-coding
+ENSG00000108021	TASOR2	transcription activation suppressor family member 2	protein-coding
+ENSG00000109255	NMU	neuromedin U	protein-coding
+ENSG00000109265	CRACD	capping protein inhibiting regulator of actin dynamics	protein-coding
+ENSG00000109519	GRPEL1	GrpE like 1, mitochondrial	protein-coding
+ENSG00000109625	CPZ	carboxypeptidase Z	protein-coding
+ENSG00000109705	NKX3-2	NK3 homeobox 2	protein-coding
+ENSG00000109861	CTSC	cathepsin C	protein-coding
+ENSG00000109881	CCDC34	coiled-coil domain containing 34	protein-coding
+ENSG00000109911	ELP4	elongator acetyltransferase complex subunit 4	protein-coding
+ENSG00000109919	MTCH2	mitochondrial carrier 2	protein-coding
+ENSG00000109920	FNBP4	formin binding protein 4	protein-coding
+ENSG00000110011	DNAJC4	DnaJ heat shock protein family (Hsp40) member C4	protein-coding
+ENSG00000110025	SNX15	sorting nexin 15	protein-coding
+ENSG00000110046	ATG2A	autophagy related 2A	protein-coding
+ENSG00000110047	EHD1	EH domain containing 1	protein-coding
+ENSG00000110076	NRXN2	neurexin 2	protein-coding
+ENSG00000110172	CHORDC1	cysteine and histidine rich domain containing 1	protein-coding
+ENSG00000110492	MDK	midkine	protein-coding
+ENSG00000110497	AMBRA1	autophagy and beclin 1 regulator 1	protein-coding
+ENSG00000110514	MADD	MAP kinase activating death domain	protein-coding
+ENSG00000110536	PTPMT1	protein tyrosine phosphatase mitochondrial 1	protein-coding
+ENSG00000111057	KRT18	keratin 18	protein-coding
+ENSG00000111077	TNS2	tensin 2	protein-coding
+ENSG00000111481	COPZ1	coat protein complex I subunit zeta 1	protein-coding
+ENSG00000111816	FRK	fyn related Src family tyrosine kinase	protein-coding
+ENSG00000111817	DSE	dermatan sulfate epimerase	protein-coding
+ENSG00000111832	RWDD1	RWD domain containing 1	protein-coding
+ENSG00000111834	RSPH4A	radial spoke head component 4A	protein-coding
+ENSG00000112282	MED23	mediator complex subunit 23	protein-coding
+ENSG00000112299	VNN1	vanin 1	protein-coding
+ENSG00000112303	VNN2	vanin 2	protein-coding
+ENSG00000112306	RPS12	ribosomal protein S12	protein-coding
+ENSG00000112319	EYA4	EYA transcriptional coactivator and phosphatase 4	protein-coding
+ENSG00000112837	TBX18	T-box transcription factor 18	protein-coding
+ENSG00000113083	LOX	lysyl oxidase	protein-coding
+ENSG00000113396	SLC27A6	solute carrier family 27 member 6	protein-coding
+ENSG00000113719	ERGIC1	endoplasmic reticulum-golgi intermediate compartment 1	protein-coding
+ENSG00000113732	ATP6V0E1	ATPase H+ transporting V0 subunit e1	protein-coding
+ENSG00000113734	BNIP1	BCL2 interacting protein 1	protein-coding
+ENSG00000114120	SLC25A36	solute carrier family 25 member 36	protein-coding
+ENSG00000114125	RNF7	ring finger protein 7	protein-coding
+ENSG00000114126	TFDP2	transcription factor Dp-2	protein-coding
+ENSG00000114127	XRN1	5'-3' exoribonuclease 1	protein-coding
+ENSG00000114268	PFKFB4	6-phosphofructo-2-kinase/fructose-2,6-biphosphatase 4	protein-coding
+ENSG00000114270	COL7A1	collagen type VII alpha 1 chain	protein-coding
+ENSG00000114302	PRKAR2A	protein kinase cAMP-dependent type II regulatory subunit alpha	protein-coding
+ENSG00000114316	USP4	ubiquitin specific peptidase 4	protein-coding
+ENSG00000114353	GNAI2	G protein subunit alpha i2	protein-coding
+ENSG00000114378	HYAL1	hyaluronidase 1	protein-coding
+ENSG00000114383	TUSC2	tumor suppressor 2, mitochondrial calcium regulator	protein-coding
+ENSG00000114388	NPRL2	NPR2 like, GATOR1 complex subunit	protein-coding
+ENSG00000114395	CYB561D2	cytochrome b561 family member D2	protein-coding
+ENSG00000114735	HEMK1	HemK methyltransferase 1, mitochondrial release factors N(5)-glutamine	protein-coding
+ENSG00000114737	CISH	cytokine inducible SH2 containing protein	protein-coding
+ENSG00000114738	MAPKAPK3	MAPK activated protein kinase 3	protein-coding
+ENSG00000115290	GRB14	growth factor receptor bound protein 14	protein-coding
+ENSG00000115306	SPTBN1	spectrin beta, non-erythrocytic 1	protein-coding
+ENSG00000115310	RTN4	reticulon 4	protein-coding
+ENSG00000115339	GALNT3	polypeptide N-acetylgalactosaminyltransferase 3	protein-coding
+ENSG00000115355	CCDC88A	coiled-coil and HOOK domain protein 88A	protein-coding
+ENSG00000115380	EFEMP1	EGF-like fibulin extracellular matrix protein 1	protein-coding
+ENSG00000115425	PECR	peroxisomal trans-2-enoyl-CoA reductase	protein-coding
+ENSG00000115446	UNC50	unc-50 inner nuclear membrane RNA binding protein	protein-coding
+ENSG00000115457	IGFBP2	insulin like growth factor binding protein 2	protein-coding
+ENSG00000115461	IGFBP5	insulin like growth factor binding protein 5	protein-coding
+ENSG00000115514	TXNDC9	thioredoxin domain containing 9	protein-coding
+ENSG00000115526	CHST10	carbohydrate sulfotransferase 10	protein-coding
+ENSG00000115539	PDCL3	phosducin like 3	protein-coding
+ENSG00000115556	PLCD4	phospholipase C delta 4	protein-coding
+ENSG00000115568	ZNF142	zinc finger protein 142	protein-coding
+ENSG00000115641	FHL2	four and a half LIM domains 2	protein-coding
+ENSG00000115652	UXS1	UDP-glucuronate decarboxylase 1	protein-coding
+ENSG00000115677	HDLBP	high density lipoprotein binding protein	protein-coding
+ENSG00000115685	PPP1R7	protein phosphatase 1 regulatory subunit 7	protein-coding
+ENSG00000115687	PASK	PAS domain containing serine/threonine kinase	protein-coding
+ENSG00000115694	STK25	serine/threonine kinase 25	protein-coding
+ENSG00000115705	TPO	thyroid peroxidase	protein-coding
+ENSG00000115760	BIRC6	baculoviral IAP repeat containing 6	protein-coding
+ENSG00000115935	WIPF1	WAS/WASL interacting protein family member 1	protein-coding
+ENSG00000115966	ATF2	activating transcription factor 2	protein-coding
+ENSG00000116044	NFE2L2	NFE2 like bZIP transcription factor 2	protein-coding
+ENSG00000116285	ERRFI1	ERBB receptor feedback inhibitor 1	protein-coding
+ENSG00000116521	SCAMP3	secretory carrier membrane protein 3	protein-coding
+ENSG00000116539	ASH1L	ASH1 like histone lysine methyltransferase	protein-coding
+ENSG00000116574	RHOU	ras homolog family member U	protein-coding
+ENSG00000116580	GON4L	gon-4 like	protein-coding
+ENSG00000116584	ARHGEF2	Rho/Rac guanine nucleotide exchange factor 2	protein-coding
+ENSG00000116586	LAMTOR2	late endosomal/lysosomal adaptor, MAPK and MTOR activator 2	protein-coding
+ENSG00000116604	MEF2D	myocyte enhancer factor 2D	protein-coding
+ENSG00000116785	CFHR3	complement factor H related 3	protein-coding
+ENSG00000116833	NR5A2	nuclear receptor subfamily 5 group A member 2	protein-coding
+ENSG00000117360	PRPF3	pre-mRNA processing factor 3	protein-coding
+ENSG00000117362	APH1A	aph-1A gamma-secretase subunit	protein-coding
+ENSG00000118197	DDX59	DEAD-box helicase 59	protein-coding
+ENSG00000118200	CAMSAP2	calmodulin regulated spectrin associated protein family member 2	protein-coding
+ENSG00000118242	MREG	melanoregulin	protein-coding
+ENSG00000118245	TNP1	transition protein 1	protein-coding
+ENSG00000118292	C1orf54	chromosome 1 open reading frame 54	protein-coding
+ENSG00000118298	CA14	carbonic anhydrase 14	protein-coding
+ENSG00000118515	SGK1	serum/glucocorticoid regulated kinase 1	protein-coding
+ENSG00000118523	CCN2	cellular communication network factor 2	protein-coding
+ENSG00000118526	TCF21	transcription factor 21	protein-coding
+ENSG00000119147	ECRG4	ECRG4 augurin precursor	protein-coding
+ENSG00000119392	GLE1	GLE1 RNA export mediator	protein-coding
+ENSG00000119408	NEK6	NIMA related kinase 6	protein-coding
+ENSG00000119414	PPP6C	protein phosphatase 6 catalytic subunit	protein-coding
+ENSG00000119487	MAPKAP1	MAPK associated protein 1	protein-coding
+ENSG00000119522	DENND1A	DENN domain containing 1A	protein-coding
+ENSG00000119632	IFI27L2	interferon alpha inducible protein 27 like 2	protein-coding
+ENSG00000119698	PPP4R4	protein phosphatase 4 regulatory subunit 4	protein-coding
+ENSG00000119812	TSLIG3A	tRNA splicing ligase complex subunit 3A	protein-coding
+ENSG00000119820	YIPF4	Yip1 domain family member 4	protein-coding
+ENSG00000120129	DUSP1	dual specificity phosphatase 1	protein-coding
+ENSG00000120756	PLS1	plastin 1	protein-coding
+ENSG00000121621	KIF18A	kinesin family member 18A	protein-coding
+ENSG00000121898	CPXM2	carboxypeptidase X, M14 family member 2	protein-coding
+ENSG00000122026	RPL21	ribosomal protein L21	protein-coding
+ENSG00000122033	MTIF3	mitochondrial translational initiation factor 3	protein-coding
+ENSG00000122034	GTF3A	general transcription factor IIIA	protein-coding
+ENSG00000122035	RASL11A	RAS like family 11 member A	protein-coding
+ENSG00000122085	MTERF4	mitochondrial transcription termination factor 4	protein-coding
+ENSG00000122515	ZMIZ2	zinc finger MIZ-type containing 2	protein-coding
+ENSG00000122641	INHBA	inhibin subunit beta A	protein-coding
+ENSG00000122678	POLM	DNA polymerase mu	protein-coding
+ENSG00000122679	RAMP3	receptor activity modifying protein 3	protein-coding
+ENSG00000123338	NCKAP1L	NCK associated protein 1 like	protein-coding
+ENSG00000123349	PFDN5	prefoldin subunit 5	protein-coding
+ENSG00000123360	PDE1B	phosphodiesterase 1B	protein-coding
+ENSG00000123388	HOXC11	homeobox C11	protein-coding
+ENSG00000123405	NFE2	nuclear factor, erythroid 2	protein-coding
+ENSG00000123407	HOXC12	homeobox C12	protein-coding
+ENSG00000123415	SMUG1	single-strand-selective monofunctional uracil-DNA glycosylase 1	protein-coding
+ENSG00000123444	KBTBD4	kelch repeat and BTB domain containing 4	protein-coding
+ENSG00000123453	SARDH	sarcosine dehydrogenase	protein-coding
+ENSG00000123454	DBH	dopamine beta-hydroxylase	protein-coding
+ENSG00000123500	COL10A1	collagen type X alpha 1 chain	protein-coding
+ENSG00000123607	TTC21B	tetratricopeptide repeat domain 21B	protein-coding
+ENSG00000123892	RAB38	RAB38, member RAS oncogene family	protein-coding
+ENSG00000125089	SH3TC1	SH3 domain and tetratricopeptide repeats 1	protein-coding
+ENSG00000125459	MSTO1	misato mitochondrial distribution and morphology regulator 1	protein-coding
+ENSG00000125482	TTF1	transcription termination factor 1	protein-coding
+ENSG00000125484	GTF3C4	general transcription factor IIIC subunit 4	protein-coding
+ENSG00000125485	DDX31	DEAD-box helicase 31	protein-coding
+ENSG00000125827	TMX4	thioredoxin related transmembrane protein 4	protein-coding
+ENSG00000125845	BMP2	bone morphogenetic protein 2	protein-coding
+ENSG00000125885	MCM8	minichromosome maintenance 8 homologous recombination repair factor	protein-coding
+ENSG00000126062	TMEM115	transmembrane protein 115	protein-coding
+ENSG00000126233	SLURP1	secreted LY6/PLAUR domain containing 1	protein-coding
+ENSG00000126391	FRMD8	FERM domain containing 8	protein-coding
+ENSG00000126432	PRDX5	peroxiredoxin 5	protein-coding
+ENSG00000127377	CRYGN	crystallin gamma N	protein-coding
+ENSG00000127399	LRRC61	leucine rich repeat containing 61	protein-coding
+ENSG00000127445	PIN1	peptidylprolyl cis/trans isomerase, NIMA-interacting 1	protein-coding
+ENSG00000127452	FBXL12	F-box and leucine rich repeat protein 12	protein-coding
+ENSG00000127616	SMARCA4	SWI/SNF related BAF chromatin remodeling complex subunit ATPase 4	protein-coding
+ENSG00000127837	AAMP	angio associated migratory cell protein	protein-coding
+ENSG00000127838	PNKD	PNKD metallo-beta-lactamase domain containing	protein-coding
+ENSG00000127870	RNF6	ring finger protein 6	protein-coding
+ENSG00000127920	GNG11	G protein subunit gamma 11	protein-coding
+ENSG00000127990	SGCE	sarcoglycan epsilon	protein-coding
+ENSG00000127995	CASD1	CAS1 domain sialic acid O acetyltransferase 1	protein-coding
+ENSG00000128039	SRD5A3	steroid 5 alpha-reductase 3	protein-coding
+ENSG00000128040	SPINK2	serine peptidase inhibitor Kazal type 2	protein-coding
+ENSG00000128050	PAICS	phosphoribosylaminoimidazole carboxylase and phosphoribosylaminoimidazolesuccinocarboxamide synthase	protein-coding
+ENSG00000128052	KDR	kinase insert domain receptor	protein-coding
+ENSG00000128059	PPAT	phosphoribosyl pyrophosphate amidotransferase	protein-coding
+ENSG00000128268	MGAT3	beta-1,4-mannosyl-glycoprotein 4-beta-N-acetylglucosaminyltransferase	protein-coding
+ENSG00000128272	ATF4	activating transcription factor 4	protein-coding
+ENSG00000128274	A4GALT	alpha 1,4-galactosyltransferase (P1PK blood group)	protein-coding
+ENSG00000128283	CDC42EP1	CDC42 effector protein 1	protein-coding
+ENSG00000128285	MCHR1	melanin concentrating hormone receptor 1	protein-coding
+ENSG00000128298	BAIAP2L2	BAR/IMD domain containing adaptor protein 2 like 2	protein-coding
+ENSG00000128309	MPST	mercaptopyruvate sulfurtransferase	protein-coding
+ENSG00000128311	TST	thiosulfate sulfurtransferase	protein-coding
+ENSG00000128340	RAC2	Rac family small GTPase 2	protein-coding
+ENSG00000128346	C22orf23	chromosome 22 open reading frame 23	protein-coding
+ENSG00000128383	APOBEC3A	apolipoprotein B mRNA editing enzyme catalytic subunit 3A	protein-coding
+ENSG00000128394	APOBEC3F	apolipoprotein B mRNA editing enzyme catalytic subunit 3F	protein-coding
+ENSG00000128645	HOXD1	homeobox D1	protein-coding
+ENSG00000128652	HOXD3	homeobox D3	protein-coding
+ENSG00000128654	MTX2	metaxin 2	protein-coding
+ENSG00000128656	CHN1	chimerin 1	protein-coding
+ENSG00000128709	HOXD9	homeobox D9	protein-coding
+ENSG00000128710	HOXD10	homeobox D10	protein-coding
+ENSG00000128713	HOXD11	homeobox D11	protein-coding
+ENSG00000129009	ISLR	immunoglobulin superfamily containing leucine rich repeat	protein-coding
+ENSG00000129038	LOXL1	lysyl oxidase like 1	protein-coding
+ENSG00000129347	KRI1	KRI1 homolog	protein-coding
+ENSG00000129351	ILF3	interleukin enhancer binding factor 3	protein-coding
+ENSG00000129353	SLC44A2	solute carrier family 44 member 2 (CTL2 blood group)	protein-coding
+ENSG00000129355	CDKN2D	cyclin dependent kinase inhibitor 2D	protein-coding
+ENSG00000129910	CDH15	cadherin 15	protein-coding
+ENSG00000129993	CBFA2T3	CBFA2/RUNX1 partner transcriptional co-repressor 3	protein-coding
+ENSG00000130158	DOCK6	dedicator of cytokinesis 6	protein-coding
+ENSG00000130159	ECSIT	ECSIT signaling integrator	protein-coding
+ENSG00000130164	LDLR	low density lipoprotein receptor	protein-coding
+ENSG00000130165	ELOF1	elongation factor 1	protein-coding
+ENSG00000130173	ANGPTL8	angiopoietin like 8	protein-coding
+ENSG00000130175	PRKCSH	PRKCSH beta subunit of glucosidase II	protein-coding
+ENSG00000130176	CNN1	calponin 1	protein-coding
+ENSG00000130193	THEM6	thioesterase superfamily member 6	protein-coding
+ENSG00000130294	KIF1A	kinesin family member 1A	protein-coding
+ENSG00000130414	NDUFA10	NADH:ubiquinone oxidoreductase subunit A10	protein-coding
+ENSG00000130508	PXDN	peroxidasin	protein-coding
+ENSG00000130635	COL5A1	collagen type V alpha 1 chain	protein-coding
+ENSG00000130733	YIPF2	Yip1 domain family member 2	protein-coding
+ENSG00000130734	ATG4D	autophagy related 4D cysteine peptidase	protein-coding
+ENSG00000130803	ZNF317	zinc finger protein 317	protein-coding
+ENSG00000130810	PPAN	peter pan homolog	protein-coding
+ENSG00000130811	EIF3G	eukaryotic translation initiation factor 3 subunit G	protein-coding
+ENSG00000130812	ANGPTL6	angiopoietin like 6	protein-coding
+ENSG00000130813	SHFL	shiftless antiviral inhibitor of ribosomal frameshifting	protein-coding
+ENSG00000130816	DNMT1	DNA methyltransferase 1	protein-coding
+ENSG00000130818	ZNF426	zinc finger protein 426	protein-coding
+ENSG00000130939	UBE4B	ubiquitination factor E4B	protein-coding
+ENSG00000130940	CASZ1	castor zinc finger 1	protein-coding
+ENSG00000131165	CHMP1A	charged multivesicular body protein 1A	protein-coding
+ENSG00000131871	SELENOS	selenoprotein S	protein-coding
+ENSG00000131873	CHSY1	chondroitin sulfate synthase 1	protein-coding
+ENSG00000131876	SNRPA1	small nuclear ribonucleoprotein polypeptide A'	protein-coding
+ENSG00000132405	TBC1D14	TBC1 domain family member 14	protein-coding
+ENSG00000132676	DAP3	death associated protein 3	protein-coding
+ENSG00000132680	KHDC4	KH domain containing 4, pre-mRNA splicing factor	protein-coding
+ENSG00000132698	RAB25	RAB25, member RAS oncogene family	protein-coding
+ENSG00000132702	HAPLN2	hyaluronan and proteoglycan link protein 2	protein-coding
+ENSG00000132718	SYT11	synaptotagmin 11	protein-coding
+ENSG00000132964	CDK8	cyclin dependent kinase 8	protein-coding
+ENSG00000132970	WASF3	WASP family member 3	protein-coding
+ENSG00000132975	GPR12	G protein-coupled receptor 12	protein-coding
+ENSG00000133246	PRAM1	PML-RARA regulated adaptor molecule 1	protein-coding
+ENSG00000133250	ZNF414	zinc finger protein 414	protein-coding
+ENSG00000133315	MACROD1	mono-ADP ribosylhydrolase 1	protein-coding
+ENSG00000133466	C1QTNF6	C1q and TNF related 6	protein-coding
+ENSG00000133477	SACK1F	scaffolding CK1 anchoring protein F	protein-coding
+ENSG00000133561	GIMAP6	GTPase, IMAP family member 6	protein-coding
+ENSG00000133574	GIMAP4	GTPase, IMAP family member 4	protein-coding
+ENSG00000133612	AGAP3	ArfGAP with GTPase domain, ankyrin repeat and PH domain 3	protein-coding
+ENSG00000133619	KRABD3	KRAB domain containing 3	protein-coding
+ENSG00000133884	DPF2	double PHD fingers 2	protein-coding
+ENSG00000133895	MEN1	menin 1	protein-coding
+ENSG00000133937	GSC	goosecoid homeobox	protein-coding
+ENSG00000133958	UNC79	unc-79 subunit of NALCN channel complex	protein-coding
+ENSG00000134365	CFHR4	complement factor H related 4	protein-coding
+ENSG00000134376	CRB1	crumbs cell polarity complex component 1	protein-coding
+ENSG00000134452	FBH1	F-box DNA helicase 1	protein-coding
+ENSG00000134453	RBM17	RNA binding motif protein 17	protein-coding
+ENSG00000134460	IL2RA	interleukin 2 receptor subunit alpha	protein-coding
+ENSG00000134461	ANKRD16	ankyrin repeat domain 16	protein-coding
+ENSG00000134470	IL15RA	interleukin 15 receptor subunit alpha	protein-coding
+ENSG00000134569	LRP4	LDL receptor related protein 4	protein-coding
+ENSG00000134571	MYBPC3	myosin binding protein C3	protein-coding
+ENSG00000134574	DDB2	damage specific DNA binding protein 2	protein-coding
+ENSG00000134575	ACP2	acid phosphatase 2, lysosomal	protein-coding
+ENSG00000134851	TMEM165	transmembrane protein 165	protein-coding
+ENSG00000134852	CLOCK	clock circadian regulator	protein-coding
+ENSG00000134853	PDGFRA	platelet derived growth factor receptor alpha	protein-coding
+ENSG00000135315	CEP162	centrosomal protein 162	protein-coding
+ENSG00000135316	SYNCRIP	synaptotagmin binding cytoplasmic RNA interacting protein	protein-coding
+ENSG00000135317	SNX14	sorting nexin 14	protein-coding
+ENSG00000135318	NT5E	5'-nucleotidase ecto	protein-coding
+ENSG00000135324	MRAP2	melanocortin 2 receptor accessory protein 2	protein-coding
+ENSG00000135365	PHF21A	PHD finger protein 21A	protein-coding
+ENSG00000135390	ATP5MC2	ATP synthase membrane subunit c locus 2	protein-coding
+ENSG00000135426	TESPA1	thymocyte expressed, positive selection associated 1	protein-coding
+ENSG00000135447	PPP1R1A	protein phosphatase 1 regulatory inhibitor subunit 1A	protein-coding
+ENSG00000135476	ESPL1	extra spindle pole bodies like 1, separase	protein-coding
+ENSG00000135486	HNRNPA1	heterogeneous nuclear ribonucleoprotein A1	protein-coding
+ENSG00000135912	TTLL4	tubulin tyrosine ligase like 4	protein-coding
+ENSG00000135913	USP37	ubiquitin specific peptidase 37	protein-coding
+ENSG00000135926	TMBIM1	transmembrane BAX inhibitor motif containing 1	protein-coding
+ENSG00000135945	REV1	REV1 DNA directed polymerase	protein-coding
+ENSG00000135951	TSGA10	testis specific 10	protein-coding
+ENSG00000135966	TGFBRAP1	transforming growth factor beta receptor associated protein 1	protein-coding
+ENSG00000135972	MRPS9	mitochondrial ribosomal protein S9	protein-coding
+ENSG00000135974	TSLIG2	tRNA splicing ligase complex subunit 2	protein-coding
+ENSG00000136206	SPDYE1	speedy/RINGO cell cycle regulator family member E1	protein-coding
+ENSG00000136261	BZW2	basic leucine zipper and W2 domains 2	protein-coding
+ENSG00000136267	DGKB	diacylglycerol kinase beta	protein-coding
+ENSG00000136270	FASTKD4	FASTK mitochondrial RNA regulator 4	protein-coding
+ENSG00000136271	DDX56	DEAD-box helicase 56	protein-coding
+ENSG00000136274	NACAD	NAC alpha domain containing	protein-coding
+ENSG00000136279	DBNL	drebrin like	protein-coding
+ENSG00000136280	CCM2	CCM2 scaffold protein	protein-coding
+ENSG00000136286	MYO1G	myosin IG	protein-coding
+ENSG00000136531	SCN2A	sodium voltage-gated channel alpha subunit 2	protein-coding
+ENSG00000136631	VPS45	vacuolar protein sorting 45 homolog	protein-coding
+ENSG00000136807	CDK9	cyclin dependent kinase 9	protein-coding
+ENSG00000136811	ODF2	outer dense fiber of sperm tails 2	protein-coding
+ENSG00000136828	RALGPS1	Ral GEF with PH domain and SH3 binding motif 1	protein-coding
+ENSG00000136830	NIBAN2	niban apoptosis regulator 2	protein-coding
+ENSG00000136840	ST6GALNAC4	ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase 4	protein-coding
+ENSG00000136854	STXBP1	syntaxin binding protein 1	protein-coding
+ENSG00000136856	SLC2A8	solute carrier family 2 member 8	protein-coding
+ENSG00000136859	ANGPTL2	angiopoietin like 2	protein-coding
+ENSG00000136877	FPGS	folylpolyglutamate synthase	protein-coding
+ENSG00000136895	GARNL3	GTPase activating Rap/RanGAP domain like 3	protein-coding
+ENSG00000136908	DPM2	dolichyl-phosphate mannosyltransferase subunit 2, regulatory	protein-coding
+ENSG00000136918	WDR38	WD repeat domain 38	protein-coding
+ENSG00000136930	PSMB7	proteasome 20S subunit beta 7	protein-coding
+ENSG00000136933	RABEPK	Rab9 effector protein with kelch motifs	protein-coding
+ENSG00000136935	GOLGA1	golgin A1	protein-coding
+ENSG00000136942	RPL35	ribosomal protein L35	protein-coding
+ENSG00000136944	LMX1B	LIM homeobox transcription factor 1 beta	protein-coding
+ENSG00000136950	ARPC5L	actin related protein 2/3 complex subunit 5 like	protein-coding
+ENSG00000137868	STRA6	signaling receptor and transporter of retinol STRA6	protein-coding
+ENSG00000138035	PNPT1	polyribonucleotide nucleotidyltransferase 1	protein-coding
+ENSG00000138375	SMARCAL1	SNF2 related chromatin remodeling annealing helicase 1	protein-coding
+ENSG00000138430	OLA1	Obg like ATPase 1	protein-coding
+ENSG00000138433	CIRSR	corepressor of RBPJ and splicing regulator	protein-coding
+ENSG00000138621	PPCDC	phosphopantothenoylcysteine decarboxylase	protein-coding
+ENSG00000138623	SEMA7A	semaphorin 7A (JohnMiltonHagen blood group)	protein-coding
+ENSG00000138629	UBL7	ubiquitin like 7	protein-coding
+ENSG00000138829	FBN2	fibrillin 2	protein-coding
+ENSG00000139496	NUP58	nucleoporin 58	protein-coding
+ENSG00000139505	MTMR6	myotubularin related protein 6	protein-coding
+ENSG00000139517	LNX2	ligand of numb-protein X 2	protein-coding
+ENSG00000139546	TARBP2	TARBP2 subunit of RISC loading complex	protein-coding
+ENSG00000139572	GPR84	G protein-coupled receptor 84	protein-coding
+ENSG00000139574	NPFF	neuropeptide FF-amide peptide precursor	protein-coding
+ENSG00000139625	MAP3K12	mitogen-activated protein kinase kinase kinase 12	protein-coding
+ENSG00000139626	ITGB7	integrin subunit beta 7	protein-coding
+ENSG00000139631	CSAD	cysteine sulfinic acid decarboxylase	protein-coding
+ENSG00000139637	MYG1	MYG1 exonuclease	protein-coding
+ENSG00000139651	ZNF740	zinc finger protein 740	protein-coding
+ENSG00000140365	COMMD4	COMM domain containing 4	protein-coding
+ENSG00000140398	NEIL1	nei like DNA glycosylase 1	protein-coding
+ENSG00000140400	MAN2C1	mannosidase alpha class 2C member 1	protein-coding
+ENSG00000140443	IGF1R	insulin like growth factor 1 receptor	protein-coding
+ENSG00000140450	ARRDC4	arrestin domain containing 4	protein-coding
+ENSG00000140459	CYP11A1	cytochrome P450 family 11 subfamily A member 1	protein-coding
+ENSG00000140463	BBS4	Bardet-Biedl syndrome 4	protein-coding
+ENSG00000140464	PML	PML nuclear body scaffold	protein-coding
+ENSG00000140465	CYP1A1	cytochrome P450 family 1 subfamily A member 1	protein-coding
+ENSG00000140470	ADAMTS17	ADAM metallopeptidase with thrombospondin type 1 motif 17	protein-coding
+ENSG00000140471	LINS1	lines homolog 1	protein-coding
+ENSG00000140474	ULK3	unc-51 like kinase 3	protein-coding
+ENSG00000140479	PCSK6	proprotein convertase subtilisin/kexin type 6	protein-coding
+ENSG00000140497	SCAMP2	secretory carrier membrane protein 2	protein-coding
+ENSG00000140718	FTO	FTO alpha-ketoglutarate dependent dioxygenase	protein-coding
+ENSG00000140941	MAP1LC3B	microtubule associated protein 1 light chain 3 beta	protein-coding
+ENSG00000140948	ZCCHC14	zinc finger CCHC-type containing 14	protein-coding
+ENSG00000140995	DEF8	differentially expressed in FDCP 8 homolog	protein-coding
+ENSG00000141002	TCF25	TCF25 ribosome quality control complex subunit	protein-coding
+ENSG00000141012	GALNS	galactosamine (N-acetyl)-6-sulfatase	protein-coding
+ENSG00000141013	DRC4	dynein regulatory complex subunit 4	protein-coding
+ENSG00000142186	SCYL1	SCY1 like pseudokinase 1	protein-coding
+ENSG00000142303	ADAMTS10	ADAM metallopeptidase with thrombospondin type 1 motif 10	protein-coding
+ENSG00000142327	RNPEPL1	arginyl aminopeptidase like 1	protein-coding
+ENSG00000142330	CAPN10	calpain 10	protein-coding
+ENSG00000142347	MYO1F	myosin IF	protein-coding
+ENSG00000142444	TIMM29	translocase of inner mitochondrial membrane 29	protein-coding
+ENSG00000142453	CARM1	coactivator associated arginine methyltransferase 1	protein-coding
+ENSG00000142459	EVI5L	ecotropic viral integration site 5 like	protein-coding
+ENSG00000142583	SLC2A5	solute carrier family 2 member 5	protein-coding
+ENSG00000142599	RERE	arginine-glutamic acid dipeptide repeats	protein-coding
+ENSG00000142655	PEX14	peroxisomal biogenesis factor 14	protein-coding
+ENSG00000142657	PGD	phosphogluconate dehydrogenase	protein-coding
+ENSG00000143353	LYPLAL1	lysophospholipase like 1	protein-coding
+ENSG00000143363	PRUNE1	prune exopolyphosphatase 1	protein-coding
+ENSG00000143367	TUFT1	tuftelin 1	protein-coding
+ENSG00000143368	SF3B4	splicing factor 3b subunit 4	protein-coding
+ENSG00000143369	ECM1	extracellular matrix protein 1	protein-coding
+ENSG00000143373	ZNF687	zinc finger protein 687	protein-coding
+ENSG00000143374	TARS2	threonyl-tRNA synthetase 2, mitochondrial	protein-coding
+ENSG00000143375	CGN	cingulin	protein-coding
+ENSG00000143376	SNX27	sorting nexin 27	protein-coding
+ENSG00000143379	SETDB1	SET domain bifurcated histone lysine methyltransferase 1	protein-coding
+ENSG00000143382	ADAMTSL4	ADAMTS like 4	protein-coding
+ENSG00000143384	MCL1	MCL1 apoptosis regulator, BCL2 family member	protein-coding
+ENSG00000143387	CTSK	cathepsin K	protein-coding
+ENSG00000143390	RFX5	regulatory factor X5	protein-coding
+ENSG00000143393	PI4KB	phosphatidylinositol 4-kinase beta	protein-coding
+ENSG00000143398	PIP5K1A	phosphatidylinositol-4-phosphate 5-kinase type 1 alpha	protein-coding
+ENSG00000143401	ANP32E	acidic nuclear phosphoprotein 32 family member E	protein-coding
+ENSG00000143409	MINDY1	MINDY lysine 48 deubiquitinase 1	protein-coding
+ENSG00000143412	ANXA9	annexin A9	protein-coding
+ENSG00000143416	SELENBP1	selenium binding protein 1	protein-coding
+ENSG00000143418	CERS2	ceramide synthase 2	protein-coding
+ENSG00000143420	ENSA	endosulfine alpha	protein-coding
+ENSG00000143434	SEMA6C	semaphorin 6C	protein-coding
+ENSG00000143436	MRPL9	mitochondrial ribosomal protein L9	protein-coding
+ENSG00000143437	ARNT	aryl hydrocarbon receptor nuclear translocator	protein-coding
+ENSG00000143442	POGZ	pogo transposable element derived with ZNF domain	protein-coding
+ENSG00000143443	C1orf56	chromosome 1 open reading frame 56	protein-coding
+ENSG00000143450	OAZ3	ornithine decarboxylase antizyme 3	protein-coding
+ENSG00000143452	HORMAD1	HORMA domain containing 1	protein-coding
+ENSG00000143457	GOLPH3L	golgi phosphoprotein 3 like	protein-coding
+ENSG00000143458	GABPB2	GA binding protein transcription factor subunit beta 2	protein-coding
+ENSG00000143515	ATP8B2	ATPase phospholipid transporting 8B2	protein-coding
+ENSG00000143520	FLG2	filaggrin 2	protein-coding
+ENSG00000143536	CRNN	cornulin	protein-coding
+ENSG00000143537	ADAM15	ADAM metallopeptidase domain 15	protein-coding
+ENSG00000143543	JTB	jumping translocation breakpoint	protein-coding
+ENSG00000143545	RAB13	RAB13, member RAS oncogene family	protein-coding
+ENSG00000143549	TPM3	tropomyosin 3	protein-coding
+ENSG00000143552	NUP210L	nucleoporin 210 like	protein-coding
+ENSG00000143554	SLC27A3	solute carrier family 27 member 3	protein-coding
+ENSG00000143569	UBAP2L	ubiquitin associated protein 2 like	protein-coding
+ENSG00000143570	SLC39A1	solute carrier family 39 member 1	protein-coding
+ENSG00000143575	HAX1	HCLS1 associated protein X-1	protein-coding
+ENSG00000143578	CREB3L4	cAMP responsive element binding protein 3 like 4	protein-coding
+ENSG00000143590	EFNA3	ephrin A3	protein-coding
+ENSG00000143603	KCNN3	potassium calcium-activated channel subfamily N member 3	protein-coding
+ENSG00000143612	LTAP1	lipid transport auxiliary protein 1	protein-coding
+ENSG00000143614	GATAD2B	GATA zinc finger domain containing 2B	protein-coding
+ENSG00000143622	RIT1	Ras like without CAAX 1	protein-coding
+ENSG00000143627	PKLR	pyruvate kinase L/R	protein-coding
+ENSG00000143630	HCN3	hyperpolarization activated cyclic nucleotide gated potassium channel 3	protein-coding
+ENSG00000143631	FLG	filaggrin	protein-coding
+ENSG00000143727	ACP1	acid phosphatase 1	protein-coding
+ENSG00000143740	SNAP47	synaptosome associated protein 47	protein-coding
+ENSG00000143761	ARF1	ARF GTPase 1	protein-coding
+ENSG00000143772	ITPKB	inositol-trisphosphate 3-kinase B	protein-coding
+ENSG00000143774	GUK1	guanylate kinase 1	protein-coding
+ENSG00000143776	CDC42BPA	CDC42 binding protein kinase alpha	protein-coding
+ENSG00000143793	C1orf35	chromosome 1 open reading frame 35	protein-coding
+ENSG00000143799	PARP1	poly(ADP-ribose) polymerase 1	protein-coding
+ENSG00000143801	PSEN2	presenilin 2	protein-coding
+ENSG00000143816	WNT9A	Wnt family member 9A	protein-coding
+ENSG00000143947	RPS27A	ribosomal protein S27a	protein-coding
+ENSG00000144182	LIPT1	lipoyltransferase 1	protein-coding
+ENSG00000144214	LYG1	lysozyme g1	protein-coding
+ENSG00000144218	AFF3	ALF transcription elongation factor 3	protein-coding
+ENSG00000144306	SCRN3	secernin 3	protein-coding
+ENSG00000144320	LNPK	lunapark, ER junction formation factor	protein-coding
+ENSG00000144354	CDCA7	cell division cycle associated 7	protein-coding
+ENSG00000144504	ANKMY1	ankyrin repeat and MYND domain containing 1	protein-coding
+ENSG00000144579	CTDSP1	CTD small phosphatase 1	protein-coding
+ENSG00000144580	CNOT9	CCR4-NOT transcription complex subunit 9	protein-coding
+ENSG00000144635	DYNC1LI1	dynein cytoplasmic 1 light intermediate chain 1	protein-coding
+ENSG00000144645	OSBPL10	oxysterol binding protein like 10	protein-coding
+ENSG00000144935	TRPC1	transient receptor potential cation channel subfamily C member 1	protein-coding
+ENSG00000145020	AMT	aminomethyltransferase	protein-coding
+ENSG00000145022	TCTA	T cell leukemia translocation altered	protein-coding
+ENSG00000145040	UCN2	urocortin 2	protein-coding
+ENSG00000145808	ADAMTS19	ADAM metallopeptidase with thrombospondin type 1 motif 19	protein-coding
+ENSG00000145936	KCNMB1	potassium calcium-activated channel subfamily M regulatory beta subunit 1	protein-coding
+ENSG00000146205	ANO7	anoctamin 7	protein-coding
+ENSG00000146409	SLC18B1	solute carrier family 18 member B1	protein-coding
+ENSG00000146411	SLC2A12	solute carrier family 2 member 12	protein-coding
+ENSG00000146670	CDCA5	cell division cycle associated 5	protein-coding
+ENSG00000146676	PURB	purine rich element binding protein B	protein-coding
+ENSG00000147789	ZNF7	zinc finger protein 7	protein-coding
+ENSG00000147799	ARHGAP39	Rho GTPase activating protein 39	protein-coding
+ENSG00000147804	SLC39A4	solute carrier family 39 member 4	protein-coding
+ENSG00000147813	NAPRT	nicotinate phosphoribosyltransferase	protein-coding
+ENSG00000147883	CDKN2B	cyclin dependent kinase inhibitor 2B	protein-coding
+ENSG00000147889	CDKN2A	cyclin dependent kinase inhibitor 2A	protein-coding
+ENSG00000148200	NR6A1	nuclear receptor subfamily 6 group A member 1	protein-coding
+ENSG00000148248	SURF4	surfeit 4	protein-coding
+ENSG00000148288	GBGT1	globoside alpha-1,3-N-acetylgalactosaminyltransferase 1 (FORS blood group)	protein-coding
+ENSG00000148290	SURF1	SURF1 cytochrome c oxidase assembly factor	protein-coding
+ENSG00000148291	SURF2	surfeit 2	protein-coding
+ENSG00000148296	SURF6	surfeit 6	protein-coding
+ENSG00000148297	MED22	mediator complex subunit 22	protein-coding
+ENSG00000148300	REXO4	RNA exonuclease 4	protein-coding
+ENSG00000148303	RPL7A	ribosomal protein L7a	protein-coding
+ENSG00000148308	GTF3C5	general transcription factor IIIC subunit 5	protein-coding
+ENSG00000148334	PTGES2	prostaglandin E synthase 2	protein-coding
+ENSG00000148337	CIZ1	CDKN1A interacting zinc finger protein 1	protein-coding
+ENSG00000148339	SLC25A25	solute carrier family 25 member 25	protein-coding
+ENSG00000148346	LCN2	lipocalin 2	protein-coding
+ENSG00000148356	LRSAM1	leucine rich repeat and sterile alpha motif containing 1	protein-coding
+ENSG00000148516	ZEB1	zinc finger E-box binding homeobox 1	protein-coding
+ENSG00000148848	ADAM12	ADAM metallopeptidase domain 12	protein-coding
+ENSG00000148943	LIN7C	lin-7 cell polarity scaffold C	protein-coding
+ENSG00000148950	IMMP1L	inner mitochondrial membrane peptidase subunit 1	protein-coding
+ENSG00000149091	DGKZ	diacylglycerol kinase zeta	protein-coding
+ENSG00000149177	PTPRJ	protein tyrosine phosphatase receptor type J	protein-coding
+ENSG00000149179	CSTPP1	centriolar satellite-associated tubulin polyglutamylase complex regulator 1	protein-coding
+ENSG00000149182	ARFGAP2	ARF GTPase activating protein 2	protein-coding
+ENSG00000149187	CELF1	CUGBP Elav-like family member 1	protein-coding
+ENSG00000149743	TRPT1	tRNA phosphotransferase 1	protein-coding
+ENSG00000149761	NUDT22	nudix hydrolase 22	protein-coding
+ENSG00000149781	FERMT3	FERM domain containing kindlin 3	protein-coding
+ENSG00000149782	PLCB3	phospholipase C beta 3	protein-coding
+ENSG00000149792	MRPL49	mitochondrial ribosomal protein L49	protein-coding
+ENSG00000149806	FAU	FAU ubiquitin like and ribosomal protein S30 fusion	protein-coding
+ENSG00000149809	TM7SF2	transmembrane 7 superfamily member 2	protein-coding
+ENSG00000149823	VPS51	VPS51 subunit of GARP complex	protein-coding
+ENSG00000150337	FCGR1A	Fc gamma receptor Ia	protein-coding
+ENSG00000151304	SRFBP1	serum response factor binding protein 1	protein-coding
+ENSG00000151353	TMEM18	transmembrane protein 18	protein-coding
+ENSG00000151414	NEK7	NIMA related kinase 7	protein-coding
+ENSG00000151632	AKR1C2	aldo-keto reductase family 1 member C2	protein-coding
+ENSG00000152219	ARL14EP	ARF like GTPase 14 effector protein	protein-coding
+ENSG00000152484	USP12	ubiquitin specific peptidase 12	protein-coding
+ENSG00000152642	GPD1L	glycerol-3-phosphate dehydrogenase 1 like	protein-coding
+ENSG00000152683	SLC30A6	solute carrier family 30 member 6	protein-coding
+ENSG00000152689	RASGRP3	RAS guanyl releasing protein 3	protein-coding
+ENSG00000153165	RGPD3	RANBP2 like and GRIP domain containing 3	protein-coding
+ENSG00000153253	SCN3A	sodium voltage-gated channel alpha subunit 3	protein-coding
+ENSG00000153485	LYSET	lysosomal enzyme trafficking factor	protein-coding
+ENSG00000153551	CMTM7	CKLF like MARVEL transmembrane domain containing 7	protein-coding
+ENSG00000153558	FBXL2	F-box and leucine rich repeat protein 2	protein-coding
+ENSG00000153560	UBP1	upstream binding protein 1	protein-coding
+ENSG00000153922	CHD1	chromodomain helicase DNA binding protein 1	protein-coding
+ENSG00000153975	ZUP1	zinc finger containing ubiquitin peptidase 1	protein-coding
+ENSG00000154237	LRRK1	leucine rich repeat kinase 1	protein-coding
+ENSG00000154252	GAL3ST2	galactose-3-O-sulfotransferase 2	protein-coding
+ENSG00000154269	ENPP3	ectonucleotide pyrophosphatase/phosphodiesterase 3	protein-coding
+ENSG00000154358	OBSCN	obscurin, cytoskeletal calmodulin and titin-interacting RhoGEF	protein-coding
+ENSG00000154370	TRIM11	tripartite motif containing 11	protein-coding
+ENSG00000154478	GPR26	G protein-coupled receptor 26	protein-coding
+ENSG00000154485	MMP21	matrix metallopeptidase 21	protein-coding
+ENSG00000154518	ATP5MC3	ATP synthase membrane subunit c locus 3	protein-coding
+ENSG00000155275	TRMT44	tRNA methyltransferase 44 homolog	protein-coding
+ENSG00000155893	PXYLP1	2-phosphoxylose phosphatase 1	protein-coding
+ENSG00000155903	RASA2	RAS p21 protein activator 2	protein-coding
+ENSG00000156427	FGF18	fibroblast growth factor 18	protein-coding
+ENSG00000156642	NPTN	neuroplastin	protein-coding
+ENSG00000157404	KIT	KIT proto-oncogene, receptor tyrosine kinase	protein-coding
+ENSG00000157426	AASDH	aminoadipate-semialdehyde dehydrogenase	protein-coding
+ENSG00000157613	CREB3L1	cAMP responsive element binding protein 3 like 1	protein-coding
+ENSG00000157869	RAB28	RAB28, member RAS oncogene family	protein-coding
+ENSG00000158106	RHPN1	rhophilin Rho GTPase binding protein 1	protein-coding
+ENSG00000158258	CLSTN2	calsyntenin 2	protein-coding
+ENSG00000158411	MITD1	microtubule interacting and trafficking domain containing 1	protein-coding
+ENSG00000158417	EIF5B	eukaryotic translation initiation factor 5B	protein-coding
+ENSG00000158528	PPP1R9A	protein phosphatase 1 regulatory subunit 9A	protein-coding
+ENSG00000158545	ZC3H18	zinc finger CCCH-type containing 18	protein-coding
+ENSG00000158560	DYNC1I1	dynein cytoplasmic 1 intermediate chain 1	protein-coding
+ENSG00000158604	TMED4	transmembrane p24 trafficking protein 4	protein-coding
+ENSG00000158717	RNF166	ring finger protein 166	protein-coding
+ENSG00000158792	SPATA2L	spermatogenesis associated 2 like	protein-coding
+ENSG00000158805	ZNF276	zinc finger protein 276	protein-coding
+ENSG00000159164	SV2A	synaptic vesicle glycoprotein 2A	protein-coding
+ENSG00000159208	CIART	circadian associated repressor of transcription	protein-coding
+ENSG00000159322	ADPGK	ADP dependent glucokinase	protein-coding
+ENSG00000159352	PSMD4	proteasome 26S subunit ubiquitin receptor, non-ATPase 4	protein-coding
+ENSG00000159377	PSMB4	proteasome 20S subunit beta 4	protein-coding
+ENSG00000159445	THEM4	thioesterase superfamily member 4	protein-coding
+ENSG00000159450	TCHH	trichohyalin	protein-coding
+ENSG00000159455	LCE2B	late cornified envelope 2B	protein-coding
+ENSG00000159516	SPRR2G	small proline rich protein 2G	protein-coding
+ENSG00000159958	TNFRSF13C	TNF receptor superfamily member 13C	protein-coding
+ENSG00000160049	DFFA	DNA fragmentation factor subunit alpha	protein-coding
+ENSG00000160271	RALGDS	ral guanine nucleotide dissociation stimulator	protein-coding
+ENSG00000160293	VAV2	vav guanine nucleotide exchange factor 2	protein-coding
+ENSG00000160323	ADAMTS13	ADAM metallopeptidase with thrombospondin type 1 motif 13	protein-coding
+ENSG00000160325	CACFD1	calcium channel flower domain containing 1	protein-coding
+ENSG00000160326	SLC2A6	solute carrier family 2 member 6	protein-coding
+ENSG00000160339	FCN2	ficolin 2	protein-coding
+ENSG00000160401	CFAP157	cilia and flagella associated protein 157	protein-coding
+ENSG00000160404	TOR2A	torsin family 2 member A	protein-coding
+ENSG00000160408	ST6GALNAC6	ST6 N-acetylgalactosaminide alpha-2,6-sialyltransferase 6	protein-coding
+ENSG00000160685	ZBTB7B	zinc finger and BTB domain containing 7B	protein-coding
+ENSG00000160688	FLAD1	flavin adenine dinucleotide synthetase 1	protein-coding
+ENSG00000160691	SHC1	SHC adaptor protein 1	protein-coding
+ENSG00000160710	ADAR	adenosine deaminase RNA specific	protein-coding
+ENSG00000160712	IL6R	interleukin 6 receptor	protein-coding
+ENSG00000160714	UBE2Q1	ubiquitin conjugating enzyme E2 Q1	protein-coding
+ENSG00000160741	CRTC2	CREB regulated transcription coactivator 2	protein-coding
+ENSG00000160752	FDPS	farnesyl diphosphate synthase	protein-coding
+ENSG00000160753	RUSC1	RUN and SH3 domain containing 1	protein-coding
+ENSG00000160767	ENTREP3	endosomal transmembrane epsin interactor 3	protein-coding
+ENSG00000160781	PAQR6	progestin and adipoQ receptor family member 6	protein-coding
+ENSG00000160783	PMF1	polyamine modulated factor 1	protein-coding
+ENSG00000160785	SLC25A44	solute carrier family 25 member 44	protein-coding
+ENSG00000160789	LMNA	lamin A/C	protein-coding
+ENSG00000160803	UBQLN4	ubiquilin 4	protein-coding
+ENSG00000160882	CYP11B1	cytochrome P450 family 11 subfamily B member 1	protein-coding
+ENSG00000160886	LY6K	lymphocyte antigen 6 family member K	protein-coding
+ENSG00000160932	LY6E	lymphocyte antigen 6 family member E	protein-coding
+ENSG00000160948	VPS28	VPS28 subunit of ESCRT-I	protein-coding
+ENSG00000160949	TONSL	tonsoku like, DNA repair protein	protein-coding
+ENSG00000160957	RECQL4	RecQ like helicase 4	protein-coding
+ENSG00000160959	LRRC14	leucine rich repeat containing 14	protein-coding
+ENSG00000160972	PPP1R16A	protein phosphatase 1 regulatory subunit 16A	protein-coding
+ENSG00000161016	RPL8	ribosomal protein L8	protein-coding
+ENSG00000161634	DCD	dermcidin	protein-coding
+ENSG00000161638	ITGA5	integrin subunit alpha 5	protein-coding
+ENSG00000161642	ZNF385A	zinc finger protein 385A	protein-coding
+ENSG00000161847	RAVER1	ribonucleoprotein, PTB binding 1	protein-coding
+ENSG00000161888	SPC24	SPC24 component of NDC80 kinetochore complex	protein-coding
+ENSG00000161914	ZNF653	zinc finger protein 653	protein-coding
+ENSG00000162241	SLC25A45	solute carrier family 25 member 45	protein-coding
+ENSG00000162298	SYVN1	synoviolin 1	protein-coding
+ENSG00000162300	ZFPL1	zinc finger protein like 1	protein-coding
+ENSG00000162302	RPS6KA4	ribosomal protein S6 kinase A4	protein-coding
+ENSG00000162426	SLC45A1	solute carrier family 45 member 1	protein-coding
+ENSG00000162441	LZIC	leucine zipper and CTNNBIP1 domain containing	protein-coding
+ENSG00000162444	RBP7	retinol binding protein 7	protein-coding
+ENSG00000162687	KCNT2	potassium sodium-activated channel subfamily T member 2	protein-coding
+ENSG00000162702	ZNF281	zinc finger protein 281	protein-coding
+ENSG00000162804	SNED1	sushi, nidogen and EGF like domains 1	protein-coding
+ENSG00000162910	MRPL55	mitochondrial ribosomal protein L55	protein-coding
+ENSG00000162913	OBSCN-AS1	OBSCN antisense RNA 1	ncRNA
+ENSG00000162931	TRIM17	tripartite motif containing 17	protein-coding
+ENSG00000162959	MEMO1	mediator of cell motility 1	protein-coding
+ENSG00000162961	DPY30	dpy-30 histone methyltransferase complex regulatory subunit	protein-coding
+ENSG00000162994	CLHC1	clathrin heavy chain linker domain containing 1	protein-coding
+ENSG00000163001	CFAP36	cilia and flagella associated protein 36	protein-coding
+ENSG00000163050	COQ8A	coenzyme Q8A	protein-coding
+ENSG00000163125	RPRD2	regulation of nuclear pre-mRNA domain containing 2	protein-coding
+ENSG00000163131	CTSS	cathepsin S	protein-coding
+ENSG00000163141	BNIPL	BCL2 interacting protein like	protein-coding
+ENSG00000163154	TIPE2	TNF alpha induced protein 8 like 2	protein-coding
+ENSG00000163155	LYSMD1	LysM domain containing 1	protein-coding
+ENSG00000163156	SCNM1	sodium channel modifier 1	protein-coding
+ENSG00000163157	TMOD4	tropomodulin 4	protein-coding
+ENSG00000163159	VPS72	vacuolar protein sorting 72 homolog	protein-coding
+ENSG00000163191	S100A11	S100 calcium binding protein A11	protein-coding
+ENSG00000163209	SPRR3	small proline rich protein 3	protein-coding
+ENSG00000163216	SPRR2D	small proline rich protein 2D	protein-coding
+ENSG00000163239	TDRD10	tudor domain containing 10	protein-coding
+ENSG00000163263	CFAP141	cilia and flagella associated protein 141	protein-coding
+ENSG00000163328	GPR155	G protein-coupled receptor 155	protein-coding
+ENSG00000163344	PMVK	phosphomevalonate kinase	protein-coding
+ENSG00000163346	PBXIP1	PBX homeobox interacting protein 1	protein-coding
+ENSG00000163348	PYGO2	pygopus family PHD finger 2	protein-coding
+ENSG00000163352	LENEP	lens epithelial protein	protein-coding
+ENSG00000163354	DCST2	DC-STAMP domain containing 2	protein-coding
+ENSG00000163357	DCST1	DC-STAMP domain containing 1	protein-coding
+ENSG00000163364	LINC01116	long independently transcribed non-coding RNA 1116	ncRNA
+ENSG00000163374	YY1AP1	YY1 associated protein 1	protein-coding
+ENSG00000163382	NAXE	NAD(P)HX epimerase	protein-coding
+ENSG00000163449	TMEM169	transmembrane protein 169	protein-coding
+ENSG00000163462	TRIM46	tripartite motif containing 46	protein-coding
+ENSG00000163463	KRTCAP2	keratinocyte associated protein 2	protein-coding
+ENSG00000163464	CXCR1	C-X-C motif chemokine receptor 1	protein-coding
+ENSG00000163466	ARPC2	actin related protein 2/3 complex subunit 2	protein-coding
+ENSG00000163467	TSACC	TSSK6 activating cochaperone	protein-coding
+ENSG00000163468	CCT3	chaperonin containing TCP1 subunit 3	protein-coding
+ENSG00000163472	TMEM79	transmembrane protein 79	protein-coding
+ENSG00000163479	SSR2	signal sequence receptor subunit 2	protein-coding
+ENSG00000163481	RNF25	ring finger protein 25	protein-coding
+ENSG00000163482	STK36	serine/threonine kinase 36	protein-coding
+ENSG00000163539	CLASP2	cytoplasmic linker associated protein 2	protein-coding
+ENSG00000163995	ABLIM2	actin binding LIM protein family member 2	protein-coding
+ENSG00000164045	CDC25A	cell division cycle 25A	protein-coding
+ENSG00000164047	CAMP	cathelicidin antimicrobial peptide	protein-coding
+ENSG00000164048	ZNF589	zinc finger protein 589	protein-coding
+ENSG00000164049	FBXW12	F-box and WD repeat domain containing 12	protein-coding
+ENSG00000164050	PLXNB1	plexin B1	protein-coding
+ENSG00000164051	CCDC51	coiled-coil domain containing 51	protein-coding
+ENSG00000164053	ATRIP	ATR interacting protein	protein-coding
+ENSG00000164054	SHISA5	shisa family member 5	protein-coding
+ENSG00000164061	BSN	bassoon presynaptic cytomatrix protein	protein-coding
+ENSG00000164062	APEH	acylaminoacyl-peptide hydrolase	protein-coding
+ENSG00000164068	RNF123	ring finger protein 123	protein-coding
+ENSG00000164077	MON1A	MON1 vesicular trafficking associated A	protein-coding
+ENSG00000164078	MST1R	macrophage stimulating 1 receptor	protein-coding
+ENSG00000164185	ZNF474	zinc finger protein 474	protein-coding
+ENSG00000164463	CREBRF	CREB3 regulatory factor	protein-coding
+ENSG00000164465	DCBLD1	discoidin, CUB and LCCL domain containing 1	protein-coding
+ENSG00000164543	STK17A	serine/threonine kinase 17a	protein-coding
+ENSG00000164692	COL1A2	collagen type I alpha 2 chain	protein-coding
+ENSG00000164867	NOS3	nitric oxide synthase 3	protein-coding
+ENSG00000164885	CDK5	cyclin dependent kinase 5	protein-coding
+ENSG00000164889	SLC4A2	solute carrier family 4 member 2	protein-coding
+ENSG00000164896	FASTK	Fas activated serine/threonine kinase	protein-coding
+ENSG00000164897	TMUB1	transmembrane and ubiquitin like domain containing 1	protein-coding
+ENSG00000165209	STRBP	spermatid perinuclear RNA binding protein	protein-coding
+ENSG00000165219	GAPVD1	GTPase activating protein and VPS9 domains 1	protein-coding
+ENSG00000165322	ARHGAP12	Rho GTPase activating protein 12	protein-coding
+ENSG00000165566	AMER2	APC membrane recruitment protein 2	protein-coding
+ENSG00000165568	AKR1E2	aldo-keto reductase family 1 member E2	protein-coding
+ENSG00000165660	ABRAXAS2	abraxas 2, BRISC complex subunit	protein-coding
+ENSG00000165695	AK8	adenylate kinase 8	protein-coding
+ENSG00000165698	SPACA9	sperm acrosome associated 9	protein-coding
+ENSG00000165699	TSC1	TSC complex subunit 1	protein-coding
+ENSG00000165757	JCAD	junctional cadherin 5 associated	protein-coding
+ENSG00000165912	PACSIN3	protein kinase C and casein kinase substrate in neurons 3	protein-coding
+ENSG00000165915	SLC39A13	solute carrier family 39 member 13	protein-coding
+ENSG00000165916	PSMC3	proteasome 26S subunit, ATPase 3	protein-coding
+ENSG00000165917	RAPSN	receptor associated protein of the synapse	protein-coding
+ENSG00000165923	AGBL2	AGBL carboxypeptidase 2	protein-coding
+ENSG00000165943	MOAP1	modulator of apoptosis 1	protein-coding
+ENSG00000165948	IFI27L1	interferon alpha inducible protein 27 like 1	protein-coding
+ENSG00000165949	IFI27	interferon alpha inducible protein 27	protein-coding
+ENSG00000165959	CLMN	calmin	protein-coding
+ENSG00000166233	ARIH1	ariadne RBR E3 ubiquitin protein ligase 1	protein-coding
+ENSG00000166897	ELFN2	extracellular leucine rich repeat and fibronectin type III domain containing 2	protein-coding
+ENSG00000166971	AKTIP	AKT interacting protein	protein-coding
+ENSG00000167074	TEF	TEF transcription factor, PAR bZIP family member	protein-coding
+ENSG00000167077	MEI1	meiotic double-stranded break formation protein 1	protein-coding
+ENSG00000167081	PBX3	PBX homeobox 3	protein-coding
+ENSG00000167103	PIP5KL1	phosphatidylinositol-4-phosphate 5-kinase like 1	protein-coding
+ENSG00000167106	EEIG1	estrogen-induced osteoclastogenesis regulator 1	protein-coding
+ENSG00000167110	GOLGA2	golgin A2	protein-coding
+ENSG00000167112	TRUB2	TruB pseudouridine synthase family member 2	protein-coding
+ENSG00000167113	COQ4	coenzyme Q4	protein-coding
+ENSG00000167114	SLC27A4	solute carrier family 27 member 4	protein-coding
+ENSG00000167118	URM1	ubiquitin related modifier 1	protein-coding
+ENSG00000167123	CERCAM	cerebral endothelial cell adhesion molecule	protein-coding
+ENSG00000167173	PRMT2IP	PRMT2 interacting protein	protein-coding
+ENSG00000167178	ISLR2	immunoglobulin superfamily containing leucine rich repeat 2	protein-coding
+ENSG00000167508	MVD	mevalonate diphosphate decarboxylase	protein-coding
+ENSG00000167513	CDT1	chromatin licensing and DNA replication factor 1	protein-coding
+ENSG00000167515	TRAPPC2L	trafficking protein particle complex subunit 2L	protein-coding
+ENSG00000167522	ANKRD11	ankyrin repeat domain 11	protein-coding
+ENSG00000167523	SPATA33	spermatogenesis associated 33	protein-coding
+ENSG00000167526	RPL13	ribosomal protein L13	protein-coding
+ENSG00000167653	PSCA	prostate stem cell antigen	protein-coding
+ENSG00000167656	LY6D	lymphocyte antigen 6 family member D	protein-coding
+ENSG00000167700	SLC33A2	solute carrier family 33 member 2	protein-coding
+ENSG00000167701	GPT	glutamic--pyruvic transaminase	protein-coding
+ENSG00000167702	KIFC2	kinesin family member C2	protein-coding
+ENSG00000167768	KRT1	keratin 1	protein-coding
+ENSG00000167772	ANGPTL4	angiopoietin like 4	protein-coding
+ENSG00000167774			
+ENSG00000167775	CD320	CD320 molecule	protein-coding
+ENSG00000167778	SPRYD3	SPRY domain containing 3	protein-coding
+ENSG00000167779	IGFBP6	insulin like growth factor binding protein 6	protein-coding
+ENSG00000167780	SOAT2	sterol O-acyltransferase 2	protein-coding
+ENSG00000167785	ZNF558	zinc finger protein 558	protein-coding
+ENSG00000167807			
+ENSG00000168056	LTBP3	latent transforming growth factor beta binding protein 3	protein-coding
+ENSG00000168060	NAALADL1	N-acetylated alpha-linked acidic dipeptidase like 1	protein-coding
+ENSG00000168061	SAC3D1	SAC3 domain containing 1	protein-coding
+ENSG00000168062	BATF2	basic leucine zipper ATF-like transcription factor 2	protein-coding
+ENSG00000168066	SF1	splicing factor 1	protein-coding
+ENSG00000168067	MAP4K2	mitogen-activated protein kinase kinase kinase kinase 2	protein-coding
+ENSG00000168071	CCDC88B	coiled-coil and HOOK domain protein 88B	protein-coding
+ENSG00000168135	KCNJ4	potassium inwardly rectifying channel subfamily J member 4	protein-coding
+ENSG00000168148	H3-4	H3.4 histone, cluster member	protein-coding
+ENSG00000168159	RNF187	ring finger protein 187	protein-coding
+ENSG00000168246	UBTD2	ubiquitin domain containing 2	protein-coding
+ENSG00000168385	SEPTIN2	septin 2	protein-coding
+ENSG00000168393	DTYMK	deoxythymidylate kinase	protein-coding
+ENSG00000168395	ING5	inhibitor of growth family member 5	protein-coding
+ENSG00000168397	ATG4B	autophagy related 4B cysteine peptidase	protein-coding
+ENSG00000168439	STIP1	stress induced phosphoprotein 1	protein-coding
+ENSG00000168904	LRRC28	leucine rich repeat containing 28	protein-coding
+ENSG00000168938	PPIC	peptidylprolyl isomerase C	protein-coding
+ENSG00000169155	ZBTB43	zinc finger and BTB domain containing 43	protein-coding
+ENSG00000169231	THBS3	thrombospondin 3	protein-coding
+ENSG00000169241	SLC50A1	solute carrier family 50 member 1	protein-coding
+ENSG00000169242	EFNA1	ephrin A1	protein-coding
+ENSG00000169291	SHE	Src homology 2 domain containing E	protein-coding
+ENSG00000169469	SPRR1B	small proline rich protein 1B	protein-coding
+ENSG00000169474	SPRR1A	small proline rich protein 1A	protein-coding
+ENSG00000169507	SLC38A11	solute carrier family 38 member 11	protein-coding
+ENSG00000169509	CRCT1	cysteine rich C-terminal 1	protein-coding
+ENSG00000169519	METTL15	methyltransferase 15, mitochondrial 12S rRNA N4-cytidine	protein-coding
+ENSG00000169676	DRD5	dopamine receptor D5	protein-coding
+ENSG00000169925	BRD3	bromodomain containing 3	protein-coding
+ENSG00000170100	ZNF778	zinc finger protein 778	protein-coding
+ENSG00000170144	HNRNPA3	heterogeneous nuclear ribonucleoprotein A3	protein-coding
+ENSG00000170166	HOXD4	homeobox D4	protein-coding
+ENSG00000170248	PDCD6IP	programmed cell death 6 interacting protein	protein-coding
+ENSG00000170266	GLB1	galactosidase beta 1	protein-coding
+ENSG00000170270	GON7	GON7 subunit of KEOPS complex	protein-coding
+ENSG00000170275	CRTAP	cartilage associated protein	protein-coding
+ENSG00000170293	CMTM8	CKLF like MARVEL transmembrane domain containing 8	protein-coding
+ENSG00000170374	SP7	Sp7 transcription factor	protein-coding
+ENSG00000170421	KRT8	keratin 8	protein-coding
+ENSG00000170477	KRT4	keratin 4	protein-coding
+ENSG00000170485	NPAS2	neuronal PAS domain protein 2	protein-coding
+ENSG00000170500	LONRF2	LON peptidase N-terminal domain and ring finger 2	protein-coding
+ENSG00000170525	PFKFB3	6-phosphofructo-2-kinase/fructose-2,6-biphosphatase 3	protein-coding
+ENSG00000170619	COMMD5	COMM domain containing 5	protein-coding
+ENSG00000170627	GTSF1	gametocyte specific factor 1	protein-coding
+ENSG00000170631	ZNF16	zinc finger protein 16	protein-coding
+ENSG00000170653	ATF7	activating transcription factor 7	protein-coding
+ENSG00000170759	KIF5B	kinesin family member 5B	protein-coding
+ENSG00000170801	HTRA3	HtrA serine peptidase 3	protein-coding
+ENSG00000170835	CEL	carboxyl ester lipase	protein-coding
+ENSG00000170946	DNAJC24	DnaJ heat shock protein family (Hsp40) member C24	protein-coding
+ENSG00000171105	INSR	insulin receptor	protein-coding
+ENSG00000171115	GIMAP8	GTPase, IMAP family member 8	protein-coding
+ENSG00000171130	ATP6V0E2	ATPase H+ transporting V0 subunit e2	protein-coding
+ENSG00000171159	BBLN	bublin coiled coil protein	protein-coding
+ENSG00000171169	NAIF1	nuclear apoptosis inducing factor 1	protein-coding
+ENSG00000171219	CDC42BPG	CDC42 binding protein kinase gamma	protein-coding
+ENSG00000171243	SOSTDC1	sclerostin domain containing 1	protein-coding
+ENSG00000171291	ZNF439	zinc finger protein 439	protein-coding
+ENSG00000171295	ZNF440	zinc finger protein 440	protein-coding
+ENSG00000171448	ZBTB26	zinc finger and BTB domain containing 26	protein-coding
+ENSG00000171466	ZNF562	zinc finger protein 562	protein-coding
+ENSG00000171469	ZNF561	zinc finger protein 561	protein-coding
+ENSG00000171476	HOPX	HOP homeobox	protein-coding
+ENSG00000171603	CLSTN1	calsyntenin 1	protein-coding
+ENSG00000171608	PIK3CD	phosphatidylinositol-4,5-bisphosphate 3-kinase catalytic subunit delta	protein-coding
+ENSG00000171612	SLC25A33	solute carrier family 25 member 33	protein-coding
+ENSG00000171621	SPSB1	splA/ryanodine receptor domain and SOCS box containing 1	protein-coding
+ENSG00000172037	LAMB2	laminin subunit beta 2	protein-coding
+ENSG00000172046	USP19	ubiquitin specific peptidase 19	protein-coding
+ENSG00000172053	QARS1	glutaminyl-tRNA synthetase 1	protein-coding
+ENSG00000172113	NME6	NME/NM23 nucleoside diphosphate kinase 6	protein-coding
+ENSG00000172247	C1QTNF4	C1q and TNF related 4	protein-coding
+ENSG00000172346	CSDC2	cold shock domain containing C2	protein-coding
+ENSG00000172404	DNAJB7	DnaJ heat shock protein family (Hsp40) member B7	protein-coding
+ENSG00000172428	COPS9	COP9 signalosome subunit 9	protein-coding
+ENSG00000172500	FIBP	FGF1 intracellular binding protein	protein-coding
+ENSG00000172530	BANP	BTG3 associated nuclear protein	protein-coding
+ENSG00000172543	CTSW	cathepsin W	protein-coding
+ENSG00000172554	SNTG2	syntrophin gamma 2	protein-coding
+ENSG00000172638	EFEMP2	EGF-like fibulin extracellular matrix protein 2	protein-coding
+ENSG00000172732	MUS81	MUS81 structure-specific endonuclease subunit	protein-coding
+ENSG00000172757	CFL1	cofilin 1	protein-coding
+ENSG00000172789	HOXC5	homeobox C5	protein-coding
+ENSG00000172803	SNX32	sorting nexin 32	protein-coding
+ENSG00000172819	RARG	retinoic acid receptor gamma	protein-coding
+ENSG00000172845	SP3	Sp3 transcription factor	protein-coding
+ENSG00000172867	KRT2	keratin 2	protein-coding
+ENSG00000172922	RNASEH2C	ribonuclease H2 subunit C	protein-coding
+ENSG00000172977	KAT5	lysine acetyltransferase 5	protein-coding
+ENSG00000173011	TADA2B	transcriptional adaptor 2B	protein-coding
+ENSG00000173013	CFAP184	cilia and flagella associated protein 184	protein-coding
+ENSG00000173039	RELA	RELA proto-oncogene, NF-kB subunit	protein-coding
+ENSG00000173113	TRMT112	tRNA methyltransferase activator subunit 11-2	protein-coding
+ENSG00000173137	ADCK5	aarF domain containing kinase 5	protein-coding
+ENSG00000173153	ESRRA	estrogen related receptor alpha	protein-coding
+ENSG00000173171	MTX1	metaxin 1	protein-coding
+ENSG00000173207	CKS1B	CDC28 protein kinase regulatory subunit 1B	protein-coding
+ENSG00000173227	SYT12	synaptotagmin 12	protein-coding
+ENSG00000173264	GPR137	G protein-coupled receptor 137	protein-coding
+ENSG00000173327	MAP3K11	mitogen-activated protein kinase kinase kinase 11	protein-coding
+ENSG00000173338	KCNK7	potassium two pore domain channel subfamily K member 7	protein-coding
+ENSG00000173402	DAG1	dystroglycan 1	protein-coding
+ENSG00000173421	IHO1	interactor of HORMAD1 1	protein-coding
+ENSG00000173442	EHBP1L1	EH domain binding protein 1 like 1	protein-coding
+ENSG00000173457	PPP1R14B	protein phosphatase 1 regulatory inhibitor subunit 14B	protein-coding
+ENSG00000173465	ZNRD2	zinc ribbon domain containing 2	protein-coding
+ENSG00000173486	FKBP2	FKBP prolyl isomerase 2	protein-coding
+ENSG00000173511	VEGFB	vascular endothelial growth factor B	protein-coding
+ENSG00000173531	MST1	macrophage stimulating 1	protein-coding
+ENSG00000173540	GMPPB	GDP-mannose pyrophosphorylase B	protein-coding
+ENSG00000173599	PC	pyruvate carboxylase	protein-coding
+ENSG00000173611	SCAI	suppressor of cancer cell invasion	protein-coding
+ENSG00000173614	NMNAT1	nicotinamide nucleotide adenylyltransferase 1	protein-coding
+ENSG00000173621	LRFN4	leucine rich repeat and fibronectin type III domain containing 4	protein-coding
+ENSG00000173653	RCE1	Ras converting CAAX endopeptidase 1	protein-coding
+ENSG00000173705	SUSD5	sushi domain containing 5	protein-coding
+ENSG00000173715	TOP6BL	TOP6B like initiator of meiotic double strand breaks	protein-coding
+ENSG00000173825	TIGD3	tigger transposable element derived 3	protein-coding
+ENSG00000173848	NET1	neuroepithelial cell transforming 1	protein-coding
+ENSG00000173875	ZNF791	zinc finger protein 791	protein-coding
+ENSG00000173898	SPTBN2	spectrin beta, non-erythrocytic 2	protein-coding
+ENSG00000173914	RBM4B	RNA binding motif protein 4B	protein-coding
+ENSG00000173928	SWSAP1	SWIM-type zinc finger 7 associated protein 1	protein-coding
+ENSG00000173933	RBM4	RNA binding motif protein 4	protein-coding
+ENSG00000173992	CCS	copper chaperone for superoxide dismutase	protein-coding
+ENSG00000174080	CTSF	cathepsin F	protein-coding
+ENSG00000174136	RGMB	repulsive guidance molecule BMP co-receptor b	protein-coding
+ENSG00000174165	ZDHHC24	zDHHC palmitoyltransferase 24	protein-coding
+ENSG00000174177	CTU2	cytosolic thiouridylase subunit 2	protein-coding
+ENSG00000174276	ZNHIT2	zinc finger HIT-type containing 2	protein-coding
+ENSG00000174483	BBS1	Bardet-Biedl syndrome 1	protein-coding
+ENSG00000174516	PELI3	pellino E3 ubiquitin protein ligase family member 3	protein-coding
+ENSG00000174547	MRPL11	mitochondrial ribosomal protein L11	protein-coding
+ENSG00000174576	NPAS4	neuronal PAS domain protein 4	protein-coding
+ENSG00000174652	ZNF266	zinc finger protein 266	protein-coding
+ENSG00000174669	SLC29A2	solute carrier family 29 member 2	protein-coding
+ENSG00000174684	B4GAT1	beta-1,4-glucuronyltransferase 1	protein-coding
+ENSG00000174705	SH3PXD2B	SH3 and PX domains 2B	protein-coding
+ENSG00000174744	BRMS1	BRMS1 transcriptional repressor and anoikis regulator	protein-coding
+ENSG00000174780	SRP72	signal recognition particle 72	protein-coding
+ENSG00000174788	PCP2	Purkinje cell protein 2	protein-coding
+ENSG00000174791	RIN1	Ras and Rab interactor 1	protein-coding
+ENSG00000174799	CEP135	centrosomal protein 135	protein-coding
+ENSG00000174807	CD248	CD248 molecule	protein-coding
+ENSG00000174851	YIF1A	Yip1 interacting factor homolog A, membrane trafficking protein	protein-coding
+ENSG00000174871	CNIH2	cornichon family AMPA receptor auxiliary protein 2	protein-coding
+ENSG00000174876	AMY1B	amylase alpha 1B	protein-coding
+ENSG00000174903	RAB1B	RAB1B, member RAS oncogene family	protein-coding
+ENSG00000174996	KLC2	kinesin light chain 2	protein-coding
+ENSG00000175029	CTBP2	C-terminal binding protein 2	protein-coding
+ENSG00000175054	ATR	ATR checkpoint kinase	protein-coding
+ENSG00000175066	GK5	glycerol kinase 5	protein-coding
+ENSG00000175093	SPSB4	splA/ryanodine receptor domain and SOCS box containing 4	protein-coding
+ENSG00000175115	PACS1	phosphofurin acidic cluster sorting protein 1	protein-coding
+ENSG00000175164	ABO	ABO, alpha 1-3-N-acetylgalactosaminyltransferase and alpha 1-3-galactosyltransferase	protein-coding
+ENSG00000175213	ZNF408	zinc finger protein 408	protein-coding
+ENSG00000175216	CKAP5	cytoskeleton associated protein 5	protein-coding
+ENSG00000175220	ARHGAP1	Rho GTPase activating protein 1	protein-coding
+ENSG00000175224	ATG13	autophagy related 13	protein-coding
+ENSG00000175279	CENPS	centromere protein S	protein-coding
+ENSG00000175294	CATSPER1	cation channel sperm associated 1	protein-coding
+ENSG00000175315	CST6	cystatin E/M	protein-coding
+ENSG00000175334	BANF1	barrier to autointegration nuclear assembly factor 1	protein-coding
+ENSG00000175376	EIF1AD	eukaryotic translation initiation factor 1A domain containing	protein-coding
+ENSG00000175467	SART1	spliceosome associated factor 1, recruiter of U4/U6.U5 tri-snRNP	protein-coding
+ENSG00000175550	DRAP1	DR1 associated protein 1	protein-coding
+ENSG00000175573	C11orf68	chromosome 11 open reading frame 68	protein-coding
+ENSG00000175592	FOSL1	FOS like 1, AP-1 transcription factor subunit	protein-coding
+ENSG00000175602	CCDC85B	coiled-coil domain containing 85B	protein-coding
+ENSG00000175785	PRIMA1	proline rich membrane anchor 1	protein-coding
+ENSG00000175854	SWI5	SWI5 homologous recombination repair protein	protein-coding
+ENSG00000175879	HOXD8	homeobox D8	protein-coding
+ENSG00000175967	LINC02880	long independently transcribed non-coding RNA 2880	ncRNA
+ENSG00000176095	IP6K1	inositol hexakisphosphate kinase 1	protein-coding
+ENSG00000176177	ENTHD1	ENTH domain containing 1	protein-coding
+ENSG00000176399	DMRTA1	DMRT like family A1	protein-coding
+ENSG00000176438	SYNE3	spectrin repeat containing nuclear envelope family member 3	protein-coding
+ENSG00000176444	CLK2	CDC like kinase 2	protein-coding
+ENSG00000176697	BDNF	brain derived neurotrophic factor	protein-coding
+ENSG00000176715	ACSF3	acyl-CoA synthetase family member 3	protein-coding
+ENSG00000176720	BOK	BCL2 family apoptosis regulator BOK	protein-coding
+ENSG00000176946	THAP4	THAP domain containing 4	protein-coding
+ENSG00000176956	LY6H	lymphocyte antigen 6 family member H	protein-coding
+ENSG00000176973	FAM89B	family with sequence similarity 89 member B	protein-coding
+ENSG00000177096	PHETA2	PH domain containing endocytic trafficking adaptor 2	protein-coding
+ENSG00000177125	ZBTB34	zinc finger and BTB domain containing 34	protein-coding
+ENSG00000177200	CHD9	chromodomain helicase DNA binding protein 9	protein-coding
+ENSG00000177311	ZBTB38	zinc finger and BTB domain containing 38	protein-coding
+ENSG00000177335	LY6S-AS1	LY6S antisense RNA 1	ncRNA
+ENSG00000177352	CCDC71	coiled-coil domain containing 71	protein-coding
+ENSG00000177479	ARIH2	ariadne RBR E3 ubiquitin protein ligase 2	protein-coding
+ENSG00000177508	IRX3	iroquois homeobox 3	protein-coding
+ENSG00000177599	ZNF491	zinc finger protein 491	protein-coding
+ENSG00000177628	GBA1	glucosylceramidase beta 1	protein-coding
+ENSG00000177888	ZBTB41	zinc finger and BTB domain containing 41	protein-coding
+ENSG00000177954	RPS27	ribosomal protein S27	protein-coding
+ENSG00000178033	CALHM5	calcium homeostasis modulator family member 5	protein-coding
+ENSG00000178035	IMPDH2	inosine monophosphate dehydrogenase 2	protein-coding
+ENSG00000178057	NDUFAF3	NADH:ubiquinone oxidoreductase complex assembly factor 3	protein-coding
+ENSG00000178096	BOLA1	bolA family member 1	protein-coding
+ENSG00000178104	PDE4DIP	phosphodiesterase 4D interacting protein	protein-coding
+ENSG00000178149	DALRD3	DALR anticodon binding domain containing 3	protein-coding
+ENSG00000178209	PLEC	plectin	protein-coding
+ENSG00000178234	GALNT11	polypeptide N-acetylgalactosaminyltransferase 11	protein-coding
+ENSG00000178252	WDR6	WD repeat domain 6	protein-coding
+ENSG00000178372	CALML5	calmodulin like 5	protein-coding
+ENSG00000178425	NT5DC1	5'-nucleotidase domain containing 1	protein-coding
+ENSG00000178462	TUBAL3	tubulin alpha like 3	protein-coding
+ENSG00000178467	P4HTM	prolyl 4-hydroxylase, transmembrane	protein-coding
+ENSG00000178531	CTXN1	cortexin 1	protein-coding
+ENSG00000178537	SLC25A20	solute carrier family 25 member 20	protein-coding
+ENSG00000178585	CTNNBIP1	catenin beta interacting protein 1	protein-coding
+ENSG00000178586	OR6B3	olfactory receptor family 6 subfamily B member 3	protein-coding
+ENSG00000178597	PSAPL1	prosaposin like 1	protein-coding
+ENSG00000178623	GPR35	G protein-coupled receptor 35	protein-coding
+ENSG00000178662	CSRNP3	cysteine and serine rich nuclear protein 3	protein-coding
+ENSG00000178685	PARP10	poly(ADP-ribose) polymerase family member 10	protein-coding
+ENSG00000178718	RPP25	ribonuclease P/MRP subunit p25	protein-coding
+ENSG00000178719	GRINA	glutamate ionotropic receptor NMDA type subunit associated protein 1	protein-coding
+ENSG00000178741	COX5A	cytochrome c oxidase subunit 5A	protein-coding
+ENSG00000178761	FAM219B	family with sequence similarity 219 member B	protein-coding
+ENSG00000178773	CPNE7	copine 7	protein-coding
+ENSG00000178796	RIIAD1	regulatory subunit of type II PKA R-subunit domain containing 1	protein-coding
+ENSG00000178802	MPI	mannose phosphate isomerase	protein-coding
+ENSG00000178814	OPLAH	5-oxoprolinase, ATP-hydrolysing	protein-coding
+ENSG00000178896	EXOSC4	exosome component 4	protein-coding
+ENSG00000179085	DPM3	dolichyl-phosphate mannosyltransferase subunit 3, regulatory	protein-coding
+ENSG00000179091	CYC1	cytochrome c1	protein-coding
+ENSG00000179144	GIMAP7	GTPase, IMAP family member 7	protein-coding
+ENSG00000179151	EDC3	enhancer of mRNA decapping 3	protein-coding
+ENSG00000179335	CLK3	CDC like kinase 3	protein-coding
+ENSG00000179361	ARID3B	AT-rich interaction domain 3B	protein-coding
+ENSG00000179526	SHARPIN	SHANK associated RH domain interactor	protein-coding
+ENSG00000179564	LSMEM2	leucine rich single-pass membrane protein 2	protein-coding
+ENSG00000179588	ZFPM1	zinc finger protein, FOG family member 1	protein-coding
+ENSG00000179632	MAF1	MAF1 negative regulator of RNA polymerase III	protein-coding
+ENSG00000179698	WDR97	WD repeat domain 97	protein-coding
+ENSG00000179750	APOBEC3B	apolipoprotein B mRNA editing enzyme catalytic subunit 3B	protein-coding
+ENSG00000179832	MROH1	maestro heat like repeat family member 1	protein-coding
+ENSG00000179886	TIGD5	tigger transposable element derived 5	protein-coding
+ENSG00000179921	GPBAR1	G protein-coupled bile acid receptor 1	protein-coding
+ENSG00000179950	PUF60	poly(U) binding splicing factor 60	protein-coding
+ENSG00000180155	LYNX1	Ly6/neurotoxin 1	protein-coding
+ENSG00000180422	LINC00304	long independently transcribed non-coding RNA 304	ncRNA
+ENSG00000180423	HARBI1	harbinger transposase derived 1	protein-coding
+ENSG00000180720	CHRM4	cholinergic receptor muscarinic 4	protein-coding
+ENSG00000180730	SHISA2	shisa family member 2	protein-coding
+ENSG00000180739	S1PR5	sphingosine-1-phosphate receptor 5	protein-coding
+ENSG00000180758	GPR157	G protein-coupled receptor 157	protein-coding
+ENSG00000180806	HOXC9	homeobox C9	protein-coding
+ENSG00000180818	HOXC10	homeobox C10	protein-coding
+ENSG00000180855	ZNF443	zinc finger protein 443	protein-coding
+ENSG00000180871	CXCR2	C-X-C motif chemokine receptor 2	protein-coding
+ENSG00000180900	SCRIB	scribble planar cell polarity protein	protein-coding
+ENSG00000180902	D2HGDH	D-2-hydroxyglutarate dehydrogenase	protein-coding
+ENSG00000180921	SACK1H	scaffolding CK1 anchoring protein H	protein-coding
+ENSG00000181029	TRAPPC5	trafficking protein particle complex subunit 5	protein-coding
+ENSG00000181085	MAPK15	mitogen-activated protein kinase 15	protein-coding
+ENSG00000181097	LINC02878	long intergenic non-protein coding RNA 2878	
+ENSG00000181135	ZNF707	zinc finger protein 707	protein-coding
+ENSG00000181163	NPM1	nucleophosmin 1	protein-coding
+ENSG00000181218	H2AC25	H2A clustered histone 25	protein-coding
+ENSG00000181220	ZNF746	zinc finger protein 746	protein-coding
+ENSG00000181444	ZNF467	zinc finger protein 467	protein-coding
+ENSG00000181450	ZNF678	zinc finger protein 678	protein-coding
+ENSG00000181638	ZFP41	ZFP41 zinc finger protein	protein-coding
+ENSG00000181652	ATG9B	autophagy related 9B	protein-coding
+ENSG00000181790	ADGRB1	adhesion G protein-coupled receptor B1	protein-coding
+ENSG00000181873	IBA57	iron-sulfur cluster assembly factor IBA57	protein-coding
+ENSG00000181908	LINC02724	long independently transcribed non-coding RNA 2724	ncRNA
+ENSG00000182022	CHST15	carbohydrate sulfotransferase 15	protein-coding
+ENSG00000182057	OGFRP1	opioid growth factor receptor pseudogene 1	
+ENSG00000182083	OR6B2	olfactory receptor family 6 subfamily B member 2	protein-coding
+ENSG00000182132	KCNIP1	potassium voltage-gated channel interacting protein 1	protein-coding
+ENSG00000182134	TDRKH	tudor and KH domain containing	protein-coding
+ENSG00000182179	UBA7	ubiquitin like modifier activating enzyme 7	protein-coding
+ENSG00000182253	SYNM	synemin	protein-coding
+ENSG00000182255	KCNA4	potassium voltage-gated channel subfamily A member 4	protein-coding
+ENSG00000182263	FIGN	fidgetin, microtubule severing factor	protein-coding
+ENSG00000182307	C8orf33	chromosome 8 open reading frame 33	protein-coding
+ENSG00000182325	FBXL6	F-box and leucine rich repeat protein 6	protein-coding
+ENSG00000182376	PIEZO1-AS1	PIEZO1 antisense RNA 1	ncRNA
+ENSG00000182512	GLRX5	glutaredoxin 5	protein-coding
+ENSG00000182544	SLC61A1	solute carrier family 61 member 1	protein-coding
+ENSG00000182621	PLCB1	phospholipase C beta 1	protein-coding
+ENSG00000182791	CCDC87	coiled-coil domain containing 87	protein-coding
+ENSG00000182973	CNOT10	CCR4-NOT transcription complex subunit 10	protein-coding
+ENSG00000183019	MCEMP1	mast cell expressed membrane protein 1	protein-coding
+ENSG00000183060	LYSMD4	LysM domain containing 4	protein-coding
+ENSG00000183066	WBP2NL	WBP2 N-terminal like	protein-coding
+ENSG00000183172	SMDT1	single-pass membrane protein with aspartate rich tail 1	protein-coding
+ENSG00000183309	ZNF623	zinc finger protein 623	protein-coding
+ENSG00000183396	TMEM89	transmembrane protein 89	protein-coding
+ENSG00000183401	CCDC159	coiled-coil domain containing 159	protein-coding
+ENSG00000183475	ASB7	ankyrin repeat and SOCS box containing 7	protein-coding
+ENSG00000183513	COA5	cytochrome c oxidase assembly factor 5	protein-coding
+ENSG00000183569	SERHL2	serine hydrolase like 2	protein-coding
+ENSG00000183571	PGPEP1L	pyroglutamyl-peptidase I like	protein-coding
+ENSG00000183598	H3C13	H3 clustered histone 13	protein-coding
+ENSG00000183621	ZNF438	zinc finger protein 438	protein-coding
+ENSG00000183741	CBX6	chromobox 6	protein-coding
+ENSG00000183763	TRAIP	TRAF interacting protein	protein-coding
+ENSG00000183807	FAM162B	family with sequence similarity 162 member B	protein-coding
+ENSG00000183813	CCR4	C-C motif chemokine receptor 4	protein-coding
+ENSG00000183814	LIN9	lin-9 DREAM MuvB core complex component	protein-coding
+ENSG00000183856	IQGAP3	IQ motif containing GTPase activating protein 3	protein-coding
+ENSG00000183864	TOB2	transducer of ERBB2, 2	protein-coding
+ENSG00000184068	SREBF2-AS1	SREBF2 antisense RNA 1	
+ENSG00000184254	ALDH1A3	aldehyde dehydrogenase 1 family member A3	protein-coding
+ENSG00000184260	H2AC20	H2A clustered histone 20	protein-coding
+ENSG00000184270	H2AC21	H2A clustered histone 21	protein-coding
+ENSG00000184381	PLA2G6	phospholipase A2 group VI	protein-coding
+ENSG00000184428	TOP1MT	DNA topoisomerase I mitochondrial	protein-coding
+ENSG00000184678	H2BC21	H2B clustered histone 21	protein-coding
+ENSG00000184838	PRR16	proline rich 16	protein-coding
+ENSG00000184949	FAM227A	family with sequence similarity 227 member A	protein-coding
+ENSG00000184983	NDUFA6	NADH:ubiquinone oxidoreductase subunit A6	protein-coding
+ENSG00000184985	SORCS2	sortilin related VPS10 domain containing receptor 2	protein-coding
+ENSG00000185000	DGAT1	diacylglycerol O-acyltransferase 1	protein-coding
+ENSG00000185022	MAFF	MAF bZIP transcription factor F	protein-coding
+ENSG00000185122	HSF1	heat shock transcription factor 1	protein-coding
+ENSG00000185189	NRBP2	nuclear receptor binding protein 2	protein-coding
+ENSG00000185236	RAB11B	RAB11B, member RAS oncogene family	protein-coding
+ENSG00000185324	CDK10	cyclin dependent kinase 10	protein-coding
+ENSG00000185414	MRPL30	mitochondrial ribosomal protein L30	protein-coding
+ENSG00000185499	MUC1	mucin 1, cell surface associated	protein-coding
+ENSG00000185585	OLFML2A	olfactomedin like 2A	protein-coding
+ENSG00000185591	SP1	Sp1 transcription factor	protein-coding
+ENSG00000185614	INKA1	inka box actin regulator 1	protein-coding
+ENSG00000185669	SNAI3	snail family transcriptional repressor 3	protein-coding
+ENSG00000185674	LYG2	lysozyme g2	protein-coding
+ENSG00000185730	ZNF696	zinc finger protein 696	protein-coding
+ENSG00000185803	SLC52A2	solute carrier family 52 member 2	protein-coding
+ENSG00000185909	KLHDC8B	kelch domain containing 8B	protein-coding
+ENSG00000185946	RNPC3	RNA binding region (RNP1, RRM) containing 3	protein-coding
+ENSG00000186130	ZBTB6	zinc finger and BTB domain containing 6	protein-coding
+ENSG00000186184	POLR1D	RNA polymerase I and III subunit D	protein-coding
+ENSG00000186350	RXRA	retinoid X receptor alpha	protein-coding
+ENSG00000186583	SPATC1	spermatogenesis and centriole associated 1	protein-coding
+ENSG00000186792	HYAL3	hyaluronidase 3	protein-coding
+ENSG00000186844	LCE1A	late cornified envelope 1A	protein-coding
+ENSG00000186994	KANK3	KN motif and ankyrin repeat domains 3	protein-coding
+ENSG00000187051	RPS19BP1	ribosomal protein S19 binding protein 1	protein-coding
+ENSG00000187134	AKR1C1	aldo-keto reductase family 1 member C1	protein-coding
+ENSG00000187189	TSPYL4	TSPY like 4	protein-coding
+ENSG00000187260	WDR86	WD repeat domain 86	protein-coding
+ENSG00000187266	EPOR	erythropoietin receptor	protein-coding
+ENSG00000187492	CDHR4	cadherin related family member 4	protein-coding
+ENSG00000187546	AGMO	alkylglycerol monooxygenase	protein-coding
+ENSG00000187581	COX8C	cytochrome c oxidase subunit 8C	protein-coding
+ENSG00000187616	MYMK	myomaker, myoblast fusion factor	protein-coding
+ENSG00000187741	FANCA	FA complementation group A	protein-coding
+ENSG00000187904			
+ENSG00000187954	ZFTRAF1	zinc finger TRAF-type and ring finger containing 1	protein-coding
+ENSG00000188000	OR7D2	olfactory receptor family 7 subfamily D member 2	protein-coding
+ENSG00000188011	RTP5	receptor transporter protein 5 (putative)	protein-coding
+ENSG00000188167	TMPPE	transmembrane protein with metallophosphoesterase domain	protein-coding
+ENSG00000188315	C3orf62	chromosome 3 open reading frame 62	protein-coding
+ENSG00000188321	ZNF559	zinc finger protein 559	protein-coding
+ENSG00000188338	SLC38A3	solute carrier family 38 member 3	protein-coding
+ENSG00000188389	PDCD1	programmed cell death 1	protein-coding
+ENSG00000188394	GPR21	G protein-coupled receptor 21	protein-coding
+ENSG00000188488	SERPINA5	serpin family A member 5	protein-coding
+ENSG00000188523	CFAP77	cilia and flagella associated protein 77	protein-coding
+ENSG00000188542	DUSP28	dual specificity phosphatase 28	protein-coding
+ENSG00000188690	UROS	uroporphyrinogen III synthase	protein-coding
+ENSG00000188707	ZBED10P	zinc finger BED-type containing 10, pseudogene	
+ENSG00000188807	TMEM201	transmembrane protein 201	protein-coding
+ENSG00000188820	CALHM6	calcium homeostasis modulator family member 6	protein-coding
+ENSG00000188868	ZNF563	zinc finger protein 563	protein-coding
+ENSG00000189060	H1-0	H1.0 linker histone	protein-coding
+ENSG00000189241	TSPYL1	TSPY like 1	protein-coding
+ENSG00000189292	ALKAL2	ALK and LTK ligand 2	protein-coding
+ENSG00000189306	RRP7A	ribosomal RNA processing 7 homolog A	protein-coding
+ENSG00000189319	FAM53B	family with sequence similarity 53 member B	protein-coding
+ENSG00000189419	SPATA41	spermatogenesis associated 41	
+ENSG00000196110	ZNF699	zinc finger protein 699	protein-coding
+ENSG00000196136	SERPINA3	serpin family A member 3	protein-coding
+ENSG00000196139	AKR1C3	aldo-keto reductase family 1 member C3	protein-coding
+ENSG00000196150	ZNF250	zinc finger protein 250	protein-coding
+ENSG00000196152	ZNF79	zinc finger protein 79	protein-coding
+ENSG00000196189	SEMA4A	semaphorin 4A	protein-coding
+ENSG00000196236	XPNPEP3	X-prolyl aminopeptidase 3	protein-coding
+ENSG00000196262	PPIA	peptidylprolyl isomerase A	protein-coding
+ENSG00000196329	GIMAP5	GTPase, IMAP family member 5	protein-coding
+ENSG00000196358	NTNG2	netrin G2	protein-coding
+ENSG00000196363	WDR5	WD repeat domain 5	protein-coding
+ENSG00000196372	ASB13	ankyrin repeat and SOCS box containing 13	protein-coding
+ENSG00000196378	ZNF34	zinc finger protein 34	protein-coding
+ENSG00000196407	THEM5	thioesterase superfamily member 5	protein-coding
+ENSG00000196419	XRCC6	X-ray repair cross complementing 6	protein-coding
+ENSG00000196453	ZNF777	zinc finger protein 777	protein-coding
+ENSG00000196456	ZNF775	zinc finger protein 775	protein-coding
+ENSG00000196466	ZNF799	zinc finger protein 799	protein-coding
+ENSG00000196482	ESRRG	estrogen related receptor gamma	protein-coding
+ENSG00000196503	ARL9	ARF like GTPase 9	protein-coding
+ENSG00000196526	AFAP1	actin filament associated protein 1	protein-coding
+ENSG00000196588	MRTFA	myocardin related transcription factor A	protein-coding
+ENSG00000196591	HDAC2	histone deacetylase 2	protein-coding
+ENSG00000196605	ZNF846	zinc finger protein 846	protein-coding
+ENSG00000196646	ZNF136	zinc finger protein 136	protein-coding
+ENSG00000196659	IFT70B	intraflagellar transport 70B	protein-coding
+ENSG00000196666	FAM180B	family with sequence similarity 180 member B	protein-coding
+ENSG00000196757	ZNF700	zinc finger protein 700	protein-coding
+ENSG00000196814	MVB12B	multivesicular body subunit 12B	protein-coding
+ENSG00000196872	CRACDL	CRACD like	protein-coding
+ENSG00000196890	H2BC26	H2B clustered histone 26	protein-coding
+ENSG00000196911	KPNA5	karyopherin subunit alpha 5	protein-coding
+ENSG00000196990	FAM163B	family with sequence similarity 163 member B	protein-coding
+ENSG00000197044	ZNF441	zinc finger protein 441	protein-coding
+ENSG00000197054	ZNF763	zinc finger protein 763	protein-coding
+ENSG00000197084	LCE1C	late cornified envelope 1C	protein-coding
+ENSG00000197111	PCBP2	poly(rC) binding protein 2	protein-coding
+ENSG00000197136	PCNX3	pecanex 3	protein-coding
+ENSG00000197150	ABCB8	ATP binding cassette subfamily B member 8	protein-coding
+ENSG00000197249	SERPINA1	serpin family A member 1	protein-coding
+ENSG00000197256	KANK2	KN motif and ankyrin repeat domains 2	protein-coding
+ENSG00000197321	SVIL	supervillin	protein-coding
+ENSG00000197332	ZNF833P	zinc finger protein 833, pseudogene	pseudo
+ENSG00000197363	ZNF517	zinc finger protein 517	protein-coding
+ENSG00000197594	ENPP1	ectonucleotide pyrophosphatase/phosphodiesterase 1	protein-coding
+ENSG00000197622	CDC42SE1	CDC42 small effector 1	protein-coding
+ENSG00000197647	ZNF433	zinc finger protein 433	protein-coding
+ENSG00000197694	SPTAN1	spectrin alpha, non-erythrocytic 1	protein-coding
+ENSG00000197747	S100A10	S100 calcium binding protein A10	protein-coding
+ENSG00000197756	RPL37A	ribosomal protein L37a	protein-coding
+ENSG00000197757	HOXC6	homeobox C6	protein-coding
+ENSG00000197857	ZNF44	zinc finger protein 44	protein-coding
+ENSG00000197858	GPAA1	glycosylphosphatidylinositol anchor attachment 1	protein-coding
+ENSG00000197859	ADAMTSL2	ADAMTS like 2	protein-coding
+ENSG00000197912	SPG7	SPG7 matrix AAA peptidase subunit, paraplegin	protein-coding
+ENSG00000197915	HRNR	hornerin	protein-coding
+ENSG00000197933	ZNF823	zinc finger protein 823	protein-coding
+ENSG00000197958	RPL12	ribosomal protein L12	protein-coding
+ENSG00000197961	ZNF121	zinc finger protein 121	protein-coding
+ENSG00000198003	ODAD3	outer dynein arm docking complex subunit 3	protein-coding
+ENSG00000198108	CHSY3	chondroitin sulfate synthase 3	protein-coding
+ENSG00000198169	ZNF251	zinc finger protein 251	protein-coding
+ENSG00000198218	QRICH1	glutamine rich 1	protein-coding
+ENSG00000198258	UBL5	ubiquitin like 5	protein-coding
+ENSG00000198342	ZNF442	zinc finger protein 442	protein-coding
+ENSG00000198353	HOXC4	homeobox C4	protein-coding
+ENSG00000198429	ZNF69	zinc finger protein 69	protein-coding
+ENSG00000198551	ZNF627	zinc finger protein 627	protein-coding
+ENSG00000198576	ARC	activity regulated cytoskeleton associated protein	protein-coding
+ENSG00000198715	GLMP	glycosylated lysosomal membrane protein	protein-coding
+ENSG00000198792	TMEM184B	transmembrane protein 184B	protein-coding
+ENSG00000198794	SCAMP5	secretory carrier membrane protein 5	protein-coding
+ENSG00000198816	ZNF358	zinc finger protein 358	protein-coding
+ENSG00000198835	GJC2	gap junction protein gamma 2	protein-coding
+ENSG00000198837	DENND4B	DENN domain containing 4B	protein-coding
+ENSG00000198854	KPLCE	KPRP N-terminal and LCE C-terminal like protein	protein-coding
+ENSG00000198870	STKLD1	serine/threonine kinase like domain containing 1	protein-coding
+ENSG00000198911	SREBF2	sterol regulatory element binding transcription factor 2	protein-coding
+ENSG00000198931	APRT	adenine phosphoribosyltransferase	protein-coding
+ENSG00000198951	NAGA	alpha-N-acetylgalactosaminidase	protein-coding
+ENSG00000198952	SMG5	SMG5 nonsense mediated mRNA decay factor	protein-coding
+ENSG00000203288	TDRKH-AS1	TDRKH antisense RNA 1	ncRNA
+ENSG00000203327			
+ENSG00000203684	IBA57-DT	IBA57 divergent transcript	
+ENSG00000203685	STUM	stum, mechanosensory transduction mediator homolog	protein-coding
+ENSG00000203724	C1orf53	chromosome 1 open reading frame 53	protein-coding
+ENSG00000203780	FANK1	fibronectin type III and ankyrin repeat domains 1	protein-coding
+ENSG00000203785	SPRR2E	small proline rich protein 2E	protein-coding
+ENSG00000203791	EEF1AKMT2	EEF1A lysine methyltransferase 2	protein-coding
+ENSG00000203804	ADAMTSL4-AS1	ADAMTSL4 antisense RNA 1	
+ENSG00000203814	H2BC18	H2B clustered histone 18	protein-coding
+ENSG00000203875	SNHG5	small nucleolar RNA host gene 5	ncRNA
+ENSG00000204011	COL5A1-AS1	COL5A1 antisense RNA 1	
+ENSG00000204758	RPL26L1-AS1	RPL26L1 antisense RNA 1	ncRNA
+ENSG00000204764	RANBP17	RAN binding protein 17	protein-coding
+ENSG00000204839	MROH6	maestro heat like repeat family member 6	protein-coding
+ENSG00000204934	ATP6V0E2-AS1	ATP6V0E2 antisense RNA 1	ncRNA
+ENSG00000204991	SPIRE2	spire type actin nucleation factor 2	protein-coding
+ENSG00000205018			
+ENSG00000205213	LGR4	leucine rich repeat containing G protein-coupled receptor 4	protein-coding
+ENSG00000205302	SNX2	sorting nexin 2	protein-coding
+ENSG00000205352	PRR13	proline rich 13	protein-coding
+ENSG00000205363	INSYN1	inhibitory synaptic factor 1	protein-coding
+ENSG00000205517	RGL3	ral guanine nucleotide dissociation stimulator like 3	protein-coding
+ENSG00000205704	SMIM45	small integral membrane protein 45	protein-coding
+ENSG00000205959			
+ENSG00000206557	TRIM71	tripartite motif containing 71	protein-coding
+ENSG00000212743	LINC02656	long intergenic non-protein coding RNA 2656	
+ENSG00000213047	DENND1B	DENN domain containing 1B	protein-coding
+ENSG00000213190	MLLT11	MLLT11 transcription factor 7 cofactor	protein-coding
+ENSG00000213199	ASIC3	acid sensing ion channel subunit 3	protein-coding
+ENSG00000213203	GIMAP1	GTPase, IMAP family member 1	protein-coding
+ENSG00000213339	QTRT1	queuine tRNA-ribosyltransferase catalytic subunit 1	protein-coding
+ENSG00000213445	SIPA1	signal-induced proliferation-associated 1	protein-coding
+ENSG00000213465	ARL2	ARF like GTPase 2	protein-coding
+ENSG00000213563	C8orf82	chromosome 8 open reading frame 82	protein-coding
+ENSG00000213600			
+ENSG00000213619	NDUFS3	NADH:ubiquinone oxidoreductase core subunit S3	protein-coding
+ENSG00000213672	NCKIPSD	NCK interacting protein with SH3 domain	protein-coding
+ENSG00000213923	CSNK1E	casein kinase 1 epsilon	protein-coding
+ENSG00000213963	AGPS-DT	AGPS divergent transcript	ncRNA
+ENSG00000213994	PFKFB3-AS1	PFKFB3 antisense RNA 1	ncRNA
+ENSG00000214022	REPIN1	replication initiator 1	protein-coding
+ENSG00000214212	C19orf38	chromosome 19 open reading frame 38	protein-coding
+ENSG00000214357	NEURL1B	neuralized E3 ubiquitin protein ligase 1B	protein-coding
+ENSG00000214595	EML6	EMAP like 6	protein-coding
+ENSG00000214706	IFRD2	interferon related developmental regulator 2	protein-coding
+ENSG00000214960	CRPPA	CDP-L-ribitol pyrophosphorylase A	protein-coding
+ENSG00000215023	GAL3ST2-AS1	GAL3ST2 antisense RNA 1	
+ENSG00000215186	GOLGA6B	golgin A6 family member B	protein-coding
+ENSG00000215244	LINC02649	long independently transcribed non-coding RNA 2649	ncRNA
+ENSG00000215817	ZC3H11B	zinc finger CCCH-type containing 11B	protein-coding
+ENSG00000216921	FAM240C	family with sequence similarity 240 member C	protein-coding
+ENSG00000218416	GPC1-AS1	GPC1 antisense RNA 1	ncRNA
+ENSG00000219665	ZNF433-AS1	ZNF433 and ZNF878 antisense RNA 1	ncRNA
+ENSG00000220201	ZGLP1	zinc finger GATA like protein 1	protein-coding
+ENSG00000221819	GAS8-AS1	GAS8 antisense RNA 1	ncRNA
+ENSG00000221883	ARIH2OS	ARIH2 opposite strand lncRNA	ncRNA
+ENSG00000221890	NPTXR	neuronal pentraxin receptor	protein-coding
+ENSG00000222043			
+ENSG00000222044	POLR2F-AS1	POLR2F antisense RNA 1	ncRNA
+ENSG00000223343	LOC124909376	uncharacterized LOC124909376	ncRNA
+ENSG00000223374			
+ENSG00000223547	ZNF844	zinc finger protein 844	protein-coding
+ENSG00000223652	PRDM6-AS1	PRDM6 antisense RNA 1	ncRNA
+ENSG00000223751			
+ENSG00000223834	LOC124906892	uncharacterized LOC124906892	protein-coding
+ENSG00000223842			
+ENSG00000223923	TNS1-AS1	TNS1 antisense RNA 1	ncRNA
+ENSG00000223947			
+ENSG00000223991	TANAR	TWIST1 associated long noncoding RNA regulated by androgen receptor	ncRNA
+ENSG00000224020	MIR181A2HG	MIR181A2 host gene	ncRNA
+ENSG00000224023	EDRF1-DT	EDRF1 divergent transcript	ncRNA
+ENSG00000224034	LINC02561	long independently transcribed non-coding RNA 2561	ncRNA
+ENSG00000224189	HAGLR	HOXD antisense growth-associated long non-coding RNA	ncRNA
+ENSG00000224251			
+ENSG00000224272	LOC124905349	uncharacterized LOC124905349	ncRNA
+ENSG00000224276	ARHGEF2-AS1	ARHGEF2 antisense RNA 1	ncRNA
+ENSG00000224424	PRKAR2A-AS1	PRKAR2A antisense RNA 1	ncRNA
+ENSG00000224549			
+ENSG00000224568	LINC01886	long independently transcribed non-coding RNA 1886	ncRNA
+ENSG00000224577	LINC01117	long independently transcribed non-coding RNA 1117	ncRNA
+ENSG00000224883			
+ENSG00000224888	HSALR1	HSP90AB1 associated lncRNA 1	
+ENSG00000224992			
+ENSG00000225032	LOC102723566	uncharacterized LOC102723566	ncRNA
+ENSG00000225062	CATIP-AS1	CATIP antisense RNA 1	ncRNA
+ENSG00000225399			
+ENSG00000225450			
+ENSG00000225521	SNED1-AS1	SNED1 antisense RNA 1	
+ENSG00000225528	TMA7B	translation machinery associated 7 homolog B	protein-coding
+ENSG00000225556	C2CD4D	C2 calcium dependent domain containing 4D	protein-coding
+ENSG00000225614	ZNF469	zinc finger protein 469	protein-coding
+ENSG00000225697	SLC26A6	solute carrier family 26 member 6	protein-coding
+ENSG00000225756	DBH-AS1	DBH antisense RNA 1	ncRNA
+ENSG00000225855	RUSC1-AS1	RUSC1 antisense RNA 1	ncRNA
+ENSG00000225867			
+ENSG00000225951	ODF2-AS1	ODF2 antisense RNA 1	ncRNA
+ENSG00000225974			
+ENSG00000226180	LOC100129215	uncharacterized LOC100129215	ncRNA
+ENSG00000226276			
+ENSG00000226321	CROCC2	ciliary rootlet coiled-coil, rootletin family member 2	protein-coding
+ENSG00000226363	HAGLROS	HAGLR opposite strand lncRNA	
+ENSG00000226423			
+ENSG00000226647			
+ENSG00000226649			
+ENSG00000226791	LINC02611	long independently transcribed non-coding RNA 2611	ncRNA
+ENSG00000226853	GPR155-DT	GPR155 divergent transcript	
+ENSG00000226913	BSN-DT	BSN divergent transcript	ncRNA
+ENSG00000227045			
+ENSG00000227068			
+ENSG00000227188	MGAT3-AS1	MGAT3 antisense RNA 1	ncRNA
+ENSG00000227200			
+ENSG00000227218	LOC124902280	uncharacterized LOC124902280	ncRNA
+ENSG00000227479			
+ENSG00000227502	MROCKI	MARCKS cis regulating lncRNA promoter of cytokines and inflammation	ncRNA
+ENSG00000227673			
+ENSG00000227773	ASH1L-IT1	ASH1L intronic transcript 1	
+ENSG00000228013	IL6R-AS1	IL6R antisense RNA 1	ncRNA
+ENSG00000228063	LYPLAL1-DT	LYPLAL1 divergent transcript	ncRNA
+ENSG00000228108	SPTBN1-AS1	SPTBN1 antisense RNA 1	
+ENSG00000228126	FALEC	focally amplified lncRNA regulator of ECM1	ncRNA
+ENSG00000228150			
+ENSG00000228274	TOMM22-DT	TOMM22 divergent transcript	
+ENSG00000228290	TBX18-AS1	TBX18 antisense RNA 1	ncRNA
+ENSG00000228350	LINC02585	long intergenic non-protein coding RNA 2585	
+ENSG00000228395	LOC101929270	uncharacterized LOC101929270	ncRNA
+ENSG00000228423			
+ENSG00000228487			
+ENSG00000228526	MIR34AHG	MIR34A host gene	ncRNA
+ENSG00000228536	LYPLAL1-AS1	LYPLAL1 antisense RNA 1	
+ENSG00000228613	LALTOP	lung cancer associated lncRNA targeting TOP2A	
+ENSG00000228624	HDAC2-AS2	HDAC2 and HS3ST5 antisense RNA 2	ncRNA
+ENSG00000228625			
+ENSG00000228630	HOTAIR	HOX transcript antisense RNA	ncRNA
+ENSG00000228643			
+ENSG00000228799	LINC01939	long intergenic non-protein coding RNA 1939	
+ENSG00000228877	LOC100506532	uncharacterized LOC100506532	ncRNA
+ENSG00000229021			
+ENSG00000229108	LINC02587	long independently transcribed non-coding RNA 2587	ncRNA
+ENSG00000229195			
+ENSG00000229337			
+ENSG00000229379			
+ENSG00000229591			
+ENSG00000229688	CRPPA-AS1	CRPPA antisense RNA 1	ncRNA
+ENSG00000229780	UBE2Q1-AS1	UBE2Q1 antisense RNA 1	ncRNA
+ENSG00000229833	PET100	PET100 cytochrome c oxidase chaperone	protein-coding
+ENSG00000229891	LINC01315	long independently transcribed non-coding RNA 1315	ncRNA
+ENSG00000229955			
+ENSG00000229996			
+ENSG00000229999	SGSM3-AS1	SGSM3 antisense RNA 1	
+ENSG00000230107	LOC101927344	uncharacterized LOC101927344	ncRNA
+ENSG00000230149			
+ENSG00000230310	LINC02926	long intergenic non-protein coding RNA 2926	
+ENSG00000230319	TTLL1-AS1	TTLL1 antisense RNA 1	ncRNA
+ENSG00000230393			
+ENSG00000230454	LINC03143	long independently transcribed non-coding RNA 3143	ncRNA
+ENSG00000230679	ENO1-AS1	ENO1 antisense RNA 1	ncRNA
+ENSG00000230876	LINC00486	long independently transcribed non-coding RNA 486	ncRNA
+ENSG00000230912			
+ENSG00000231064	THBS3-AS1	THBS3 antisense RNA 1	ncRNA
+ENSG00000231073			
+ENSG00000231138	CPXM2-AS1	CPXM2 antisense RNA 1	
+ENSG00000231170	PDK4-AS1	PDK4 antisense RNA 1	
+ENSG00000231482			
+ENSG00000231563			
+ENSG00000231672	DIRC3	disrupted in renal carcinoma 3	ncRNA
+ENSG00000231776	LINC01611	long independently transcribed non-coding RNA 1611	ncRNA
+ENSG00000231789	PIK3CD-AS2	PIK3CD antisense RNA 2	ncRNA
+ENSG00000231851	MRPS9-AS1	MRPS9 antisense RNA 1	ncRNA
+ENSG00000231993	EP300-AS1	EP300 antisense RNA 1	ncRNA
+ENSG00000232057	MYT1L-AS2	MYT1L antisense RNA 2	
+ENSG00000232093	DCST1-AS1	DCST1 antisense RNA 1	ncRNA
+ENSG00000232112	TMA7	translation machinery associated 7 homolog	protein-coding
+ENSG00000232190	LINC02181	long independently transcribed non-coding RNA 2181	ncRNA
+ENSG00000232316	LINC02518	long independently transcribed non-coding RNA 2518	ncRNA
+ENSG00000232352	SEMA3B-AS1	SEMA3B antisense RNA 1	
+ENSG00000232485	RPL37A-DT	RPL37A divergent transcript	ncRNA
+ENSG00000232519			
+ENSG00000232536			
+ENSG00000232600	TONSL-AS1	TONSL antisense RNA 1	
+ENSG00000232671	ZNF687-AS1	ZNF687 antisense RNA 1	ncRNA
+ENSG00000232710			
+ENSG00000232807			
+ENSG00000232850	PTGES2-DT	PTGES2 divergent transcript	ncRNA
+ENSG00000232912	RERE-AS1	RERE antisense RNA 1	
+ENSG00000232956	SNHG15	small nucleolar RNA host gene 15	ncRNA
+ENSG00000233117	LINC00702	long intergenic non-protein coding RNA 702	
+ENSG00000233251	LOC100129434	uncharacterized LOC100129434	ncRNA
+ENSG00000233276	GPX1	glutathione peroxidase 1	protein-coding
+ENSG00000233321	LINC02669	long independently transcribed non-coding RNA 2669	ncRNA
+ENSG00000233334	FAM53B-AS1	FAM53B antisense RNA 1	ncRNA
+ENSG00000233360	PDXP-DT	PDXP divergent transcript	ncRNA
+ENSG00000233392	UICLM	up-regulated in colorectal cancer liver metastasis	ncRNA
+ENSG00000233721			
+ENSG00000233806	LINC01237	long independently transcribed non-coding RNA 1237	ncRNA
+ENSG00000233927	RPS28	ribosomal protein S28	protein-coding
+ENSG00000233942	LOC107986822	uncharacterized LOC107986822	ncRNA
+ENSG00000234183	H2AZ2-DT	H2AZ2 divergent transcript	ncRNA
+ENSG00000234235	LOC105373974	uncharacterized LOC105373974	ncRNA
+ENSG00000234484			
+ENSG00000234546	LNCTAM34A	long non coding transcriptional activator of miR34a	ncRNA
+ENSG00000234567	EYA4-AS2	EYA4 antisense RNA 2	
+ENSG00000234614	C2CD4D-AS1	C2CD4D and THEM5 antisense RNA 1	
+ENSG00000234616	JRK	Jrk helix-turn-helix protein	protein-coding
+ENSG00000234771	SLC25A25-AS1	SLC25A25 antisense RNA 1	
+ENSG00000234772	LINC00412	long intergenic non-protein coding RNA 412	
+ENSG00000234793			
+ENSG00000234840	LINC01239	long independently transcribed non-coding RNA 1239	ncRNA
+ENSG00000234848			
+ENSG00000234892			
+ENSG00000234943			
+ENSG00000234965	SHISA8	shisa family member 8	protein-coding
+ENSG00000235016	SEMA3F-AS1	SEMA3F antisense RNA 1	ncRNA
+ENSG00000235106	BRD3OS	BRD3 opposite strand	protein-coding
+ENSG00000235138	LOC100130548	uncharacterized LOC100130548	ncRNA
+ENSG00000235151			
+ENSG00000235172	LINC01366	long intergenic non-protein coding RNA 1366	
+ENSG00000235173	HGH1	HGH1 cochaperone	protein-coding
+ENSG00000235192			
+ENSG00000235204	LOC613206	uncharacterized LOC613206	ncRNA
+ENSG00000235236			
+ENSG00000235246	TMEM184B-AS1	TMEM184B antisense RNA 1	ncRNA
+ENSG00000235314	LINC00957	long independently transcribed non-coding RNA 957	ncRNA
+ENSG00000235319	TGFBRAP1-AS1	TGFBRAP1 antisense RNA 1	
+ENSG00000235351	ING5-AS1	ING5 antisense RNA 1	
+ENSG00000235403			
+ENSG00000235513	L3MBTL2-AS1	L3MBTL2 antisense RNA 1	
+ENSG00000235568	NFAM1	NFAT activating protein with ITAM motif 1	protein-coding
+ENSG00000235688	SNTG2-AS1	SNTG2 antisense RNA 1	ncRNA
+ENSG00000235706	DICER1-AS1	DICER1 antisense RNA 1	ncRNA
+ENSG00000235770	LINC00607	long independently transcribed non-coding RNA 607	ncRNA
+ENSG00000235837			
+ENSG00000235908	RHOA-IT1	RHOA intronic transcript 1	
+ENSG00000235919	ASH1L-AS1	ASH1L antisense RNA 1	ncRNA
+ENSG00000236039	LINC02889	long independently transcribed non-coding RNA 2889	ncRNA
+ENSG00000236272	SCUBE1-AS2	SCUBE1 antisense RNA 2	ncRNA
+ENSG00000236283			
+ENSG00000236427	CCDST	cervical cancer associated DHX9 suppressive transcript	ncRNA
+ENSG00000236643			
+ENSG00000236665			
+ENSG00000236854	LOC100271832	uncharacterized LOC100271832	ncRNA
+ENSG00000236861	BET1-AS1	BET1 antisense RNA 1	
+ENSG00000236892			
+ENSG00000236901	MIR600HG	MIR600 host gene	ncRNA
+ENSG00000236935	LOC102723878	uncharacterized LOC102723878	ncRNA
+ENSG00000236991	EDRF1-AS1	EDRF1 antisense RNA 1	ncRNA
+ENSG00000237036	ZEB1-AS1	ZEB1 antisense RNA 1	ncRNA
+ENSG00000237037	NDUFA6-DT	NDUFA6 divergent transcript	ncRNA
+ENSG00000237070	LOC105375166	uncharacterized LOC105375166	ncRNA
+ENSG00000237380	HOXD-AS2	HOXD cluster antisense RNA 2	
+ENSG00000237410	NRXN2-AS1	NRXN2 antisense RNA 1	
+ENSG00000237479	LOC105373876	uncharacterized LOC105373876	ncRNA
+ENSG00000237773	LOC101927609	uncharacterized LOC101927609	ncRNA
+ENSG00000237781	ADAMTSL4-AS2	ADAMTSL4 antisense RNA 2	ncRNA
+ENSG00000237797	MACORIS	macrophage enriched lincRNA repressor of IFN-gamma signaling	
+ENSG00000237798	WIPF1-AS1	WIPF1 and CHRNA1 antisense RNA 1	ncRNA
+ENSG00000237976	RFX5-AS1	RFX5 antisense RNA 1	ncRNA
+ENSG00000238018	SPTBN1-AS2	SPTBN1 antisense RNA 2	
+ENSG00000238133	MAP3K20-AS1	MAP3K20 antisense RNA 1	ncRNA
+ENSG00000238232			
+ENSG00000238273			
+ENSG00000238290	ERRFI1-DT	ERRFI1 divergent transcript	
+ENSG00000239306	RBM14	RNA binding motif protein 14	protein-coding
+ENSG00000239377	ZNF775-AS1	ZNF775 antisense RNA 1	ncRNA
+ENSG00000239713	APOBEC3G	apolipoprotein B mRNA editing enzyme catalytic subunit 3G	protein-coding
+ENSG00000239900	ADSL	adenylosuccinate lyase	protein-coding
+ENSG00000239911	PRKAG2-AS1	PRKAG2 antisense RNA 1	
+ENSG00000240038	AMY2B	amylase alpha 2B	protein-coding
+ENSG00000240449	REPIN1-AS1	REPIN1 antisense RNA 1	ncRNA
+ENSG00000241360	PDXP	pyridoxal phosphatase	protein-coding
+ENSG00000241449			
+ENSG00000241456	CRYGN-AS1	CRYGN antisense RNA 1	
+ENSG00000241563	CORT	cortistatin	protein-coding
+ENSG00000241794	SPRR2A	small proline rich protein 2A	protein-coding
+ENSG00000241962			
+ENSG00000242247	ARFGAP3	ARF GTPase activating protein 3	protein-coding
+ENSG00000242252	BGLAP	bone gamma-carboxyglutamate protein	protein-coding
+ENSG00000242258	LINC00996	long independently transcribed non-coding RNA 996	ncRNA
+ENSG00000242265	PEG10	paternally expressed 10	protein-coding
+ENSG00000243018			
+ENSG00000243364	EFNA4	ephrin A4	protein-coding
+ENSG00000243433			
+ENSG00000243477	NAA80	N-alpha-acetyltransferase 80, NatH catalytic subunit	protein-coding
+ENSG00000243480	AMY2A	amylase alpha 2A	protein-coding
+ENSG00000243811	APOBEC3D	apolipoprotein B mRNA editing enzyme catalytic subunit 3D	protein-coding
+ENSG00000243836	WDR86-AS1	WDR86 antisense RNA 1	
+ENSG00000243902	ELFN2	extracellular leucine rich repeat and fibronectin type III domain containing 2	protein-coding
+ENSG00000244094	SPRR2F	small proline rich protein 2F	protein-coding
+ENSG00000244124	ATP1B3-AS1	ATP1B3 antisense RNA 1	
+ENSG00000244151			
+ENSG00000244158	CALHM6-AS1	CALHM6 antisense RNA 1	
+ENSG00000244165	P2RY11	purinergic receptor P2Y11	protein-coding
+ENSG00000244327			
+ENSG00000244414	CFHR1	complement factor H related 1	protein-coding
+ENSG00000244509	APOBEC3C	apolipoprotein B mRNA editing enzyme catalytic subunit 3C	protein-coding
+ENSG00000245156			
+ENSG00000245468	LINC02447	long intergenic non-protein coding RNA 2447	
+ENSG00000245532	NEAT1	nuclear paraspeckle assembly transcript 1	ncRNA
+ENSG00000245573	BDNF-AS	BDNF antisense RNA	ncRNA
+ENSG00000245694	LOC101927480	uncharacterized LOC101927480	ncRNA
+ENSG00000245937	SLC12A2-DT	SLC12A2 divergent transcript	ncRNA
+ENSG00000246763	RGMB-AS1	RGMB antisense RNA 1	ncRNA
+ENSG00000247092	SNHG10	small nucleolar RNA host gene 10	ncRNA
+ENSG00000247240	UBL7-DT	UBL7 divergent transcript	ncRNA
+ENSG00000247317	LY6E-DT	LY6E divergent transcript	
+ENSG00000247675	LRP4-AS1	LRP4 antisense RNA 1	ncRNA
+ENSG00000248300	LINC02360	long independently transcribed non-coding RNA 2360	ncRNA
+ENSG00000248489	LOC100289230	uncharacterized LOC100289230	ncRNA
+ENSG00000248540	ISLR2-AS1	ISLR2 antisense RNA 1	ncRNA
+ENSG00000248576	CMARR	cardiomyocyte maturation related lncRNA	ncRNA
+ENSG00000248643	RBM14-RBM4	RBM14-RBM4 readthrough	protein-coding
+ENSG00000248746	ACTN3	actinin alpha 3	protein-coding
+ENSG00000248758			
+ENSG00000248773			
+ENSG00000248927			
+ENSG00000249388	LINC03234	long independently transcribed non-coding RNA 3234	ncRNA
+ENSG00000249417			
+ENSG00000249456			
+ENSG00000249602			
+ENSG00000249610	ZNF474-AS1	ZNF474 antisense RNA 1	
+ENSG00000249693	SPMAP2L	sperm microtubule associated protein 2 like	protein-coding
+ENSG00000249700	SRD5A3-AS1	SRD5A3 antisense RNA 1	ncRNA
+ENSG00000249709	ZNF564	zinc finger protein 564	protein-coding
+ENSG00000249853	HS3ST5	heparan sulfate-glucosamine 3-sulfotransferase 5	protein-coding
+ENSG00000249996	PPIC-AS1	PPIC antisense RNA 1	
+ENSG00000250133	HOXC-AS2	HOXC cluster antisense RNA 2	ncRNA
+ENSG00000250170	RASA2-IT1	RASA2 intronic transcript 1	ncRNA
+ENSG00000250432	FAM242C	family with sequence similarity 242 member C	
+ENSG00000250451	HOXC-AS1	HOXC cluster antisense RNA 1	ncRNA
+ENSG00000250571	GLI4	GLI family zinc finger 4	protein-coding
+ENSG00000250646			
+ENSG00000250734			
+ENSG00000250742	LINC02381	long independently transcribed non-coding RNA 2381	ncRNA
+ENSG00000251054			
+ENSG00000251186			
+ENSG00000251209	LINC00923	long independently transcribed non-coding RNA 923	ncRNA
+ENSG00000251224	CNOT10-AS1	CNOT10 antisense RNA 1	ncRNA
+ENSG00000251562	MALAT1	metastasis associated lung adenocarcinoma transcript 1	ncRNA
+ENSG00000251615			
+ENSG00000253196	SLURP2-AS1	SLURP2 antisense RNA 1	ncRNA
+ENSG00000253295	LOC101928093	uncharacterized LOC101928093	ncRNA
+ENSG00000253348	LOC107986474	uncharacterized LOC107986474	ncRNA
+ENSG00000253716	MINCR	MYC-induced long non-coding RNA	ncRNA
+ENSG00000253741	LNCOC1	lncRNA associated with ovarian cancer 1	ncRNA
+ENSG00000253858	KCNIP1-AS2	KCNIP1 antisense RNA 2	
+ENSG00000254338	MAFA-AS1	MAFA antisense RNA 1	
+ENSG00000254389	RHPN1-AS1	RHPN1 antisense RNA 1	ncRNA
+ENSG00000254461			
+ENSG00000254470	AP5B1	adaptor related protein complex 5 subunit beta 1	protein-coding
+ENSG00000254510			
+ENSG00000254533			
+ENSG00000254539			
+ENSG00000254548			
+ENSG00000254606			
+ENSG00000254614	CAPN1-AS1	CAPN1 antisense RNA 1	ncRNA
+ENSG00000254639			
+ENSG00000254726	MEX3A	mex-3 RNA binding family member A	protein-coding
+ENSG00000254756			
+ENSG00000254762	KLC2-AS2	KLC2 antisense RNA 2	
+ENSG00000254812			
+ENSG00000254855	KLC2-AS1	KLC2 antisense RNA 1	
+ENSG00000254859			
+ENSG00000254862	LGR4-AS1	LGR4 antisense RNA 1	ncRNA
+ENSG00000254879	PTPRJ-AS1	PTPRJ antisense RNA 1	
+ENSG00000254986	DPP3	dipeptidyl peptidase 3	protein-coding
+ENSG00000255038			
+ENSG00000255050			
+ENSG00000255148			
+ENSG00000255164			
+ENSG00000255182			
+ENSG00000255197	SLC39A13-AS1	SLC39A13 antisense RNA 1	ncRNA
+ENSG00000255224			
+ENSG00000255241			
+ENSG00000255320	LOC124902694	uncharacterized LOC124902694	protein-coding
+ENSG00000255343			
+ENSG00000255456			
+ENSG00000255468	B4GAT1-DT	B4GAT1 divergent transcript	ncRNA
+ENSG00000255478			
+ENSG00000255480			
+ENSG00000255517	DPP3-DT	DPP3 divergent transcript	
+ENSG00000255520			
+ENSG00000255557			
+ENSG00000255559	ZNF252P-AS1	ZNF252P antisense RNA 1	ncRNA
+ENSG00000256116			
+ENSG00000256341			
+ENSG00000256481			
+ENSG00000256746	MADD-AS1	MADD antisense RNA 1	ncRNA
+ENSG00000256897			
+ENSG00000256940	PPP1R14B-AS1	PPP1R14B antisense RNA 1	
+ENSG00000257086			
+ENSG00000257337	TNS2-AS1	TNS2 antisense RNA 1	ncRNA
+ENSG00000257446	ZNF878	zinc finger protein 878	protein-coding
+ENSG00000257475			
+ENSG00000257524			
+ENSG00000257534			
+ENSG00000257605	MYG1-AS1	MYG1 antisense RNA 1	
+ENSG00000257808	CSAD-AS1	CSAD antisense RNA 1	
+ENSG00000258086	GPR84-AS1	GPR84, ZNF385A, ITGA5 and GTSF1 antisense RNA 1	
+ENSG00000258344			
+ENSG00000258483	LINC02251	long independently transcribed non-coding RNA 2251	ncRNA
+ENSG00000258499	LINC02287	long independently transcribed non-coding RNA 2287	ncRNA
+ENSG00000258539			
+ENSG00000258572	SYNE3-AS1	SYNE3 antisense RNA 1	ncRNA
+ENSG00000258839	MC1R	melanocortin 1 receptor	protein-coding
+ENSG00000258933	LINC02279	long intergenic non-protein coding RNA 2279	
+ENSG00000258947	TUBB3	tubulin beta 3 class III	protein-coding
+ENSG00000258987			
+ENSG00000259066			
+ENSG00000259182	LOC124903564	uncharacterized LOC124903564	ncRNA
+ENSG00000259363			
+ENSG00000259424	IRAIN	IGF1R antisense imprinted non-protein coding RNA	
+ENSG00000259430	CERS3-AS1	CERS3 antisense RNA 1	
+ENSG00000259475	SYNM-AS1	SYNM antisense RNA 1	
+ENSG00000259528			
+ENSG00000259540	LOC102723335	uncharacterized LOC102723335	ncRNA
+ENSG00000259583	ALDH1A3-AS1	ALDH1A3 antisense RNA 1	ncRNA
+ENSG00000259590	LINC02244	long independently transcribed non-coding RNA 2244	ncRNA
+ENSG00000259621	IGF1R-AS2	IGF1R antisense RNA 2	
+ENSG00000259755	LRRK1-AS1	LRRK1 antisense RNA 1	
+ENSG00000259783	LINC02259	long independently transcribed non-coding RNA 2259	ncRNA
+ENSG00000259803	SLC22A31	solute carrier family 22 member 31	protein-coding
+ENSG00000259877	ZNF778-DT	ZNF778 divergent transcript	ncRNA
+ENSG00000259881	LOC101927793	uncharacterized LOC101927793	ncRNA
+ENSG00000259921			
+ENSG00000259926			
+ENSG00000259994			
+ENSG00000260088	DDX59-AS1	DDX59 antisense RNA 1	ncRNA
+ENSG00000260121			
+ENSG00000260194			
+ENSG00000260233	ZNRD2-DT	ZNRD2 divergent transcript	
+ENSG00000260238	PMF1-BGLAP	PMF1-BGLAP readthrough	protein-coding
+ENSG00000260259	LINC02166	long independently transcribed non-coding RNA 2166	ncRNA
+ENSG00000260274			
+ENSG00000260279	ANKRD11-AS3	ANKRD11 antisense RNA 3	ncRNA
+ENSG00000260428	SCX	scleraxis bHLH transcription factor	protein-coding
+ENSG00000260456	C16orf95	chromosome 16 open reading frame 95	protein-coding
+ENSG00000260466	SLC7A5-AS1	SLC7A5 antisense RNA 1	ncRNA
+ENSG00000260509			
+ENSG00000260528	LINC02193	long intergenic non-protein coding RNA 2193	ncRNA
+ENSG00000260597			
+ENSG00000260630	SNAI3-AS1	SNAI3 antisense RNA 1	ncRNA
+ENSG00000260671			
+ENSG00000260672			
+ENSG00000260804	LINC01963	long independently transcribed non-coding RNA 1963	ncRNA
+ENSG00000260868	LINC01960	long independently transcribed non-coding RNA 1960	ncRNA
+ENSG00000260919			
+ENSG00000260942	CAPN10-DT	CAPN10 divergent transcript	ncRNA
+ENSG00000260997			
+ENSG00000261019			
+ENSG00000261049			
+ENSG00000261054	SYNM-AS2	SYNM antisense RNA 2	
+ENSG00000261094			
+ENSG00000261118	ANKRD11-DT	ANKRD11 divergent transcript	ncRNA
+ENSG00000261168			
+ENSG00000261172			
+ENSG00000261186	LINC03100	long independently transcribed non-coding RNA 3100	ncRNA
+ENSG00000261187			
+ENSG00000261236	BOP1	BOP1 ribosomal biogenesis factor	protein-coding
+ENSG00000261253	ANKRD11-AS2	ANKRD11 antisense RNA 2	ncRNA
+ENSG00000261291			
+ENSG00000261338			
+ENSG00000261363			
+ENSG00000261373	VPS9D1-AS1	VPS9D1 antisense RNA 1	ncRNA
+ENSG00000261423	TMEM202-AS1	TMEM202 antisense RNA 1	
+ENSG00000261572			
+ENSG00000261573	PTPRC-AS1	PTPRC antisense RNA 1	ncRNA
+ENSG00000261587	CATSPERQ	catsper channel auxiliary subunit theta	protein-coding
+ENSG00000261592			
+ENSG00000261616	TTC23-AS1	TTC23 antisense RNA 1	ncRNA
+ENSG00000261630			
+ENSG00000261651			
+ENSG00000261692			
+ENSG00000261744	ZFPM1-AS1	ZFPM1 antisense RNA 1	ncRNA
+ENSG00000261801	LOXL1-AS1	LOXL1 antisense RNA 1	ncRNA
+ENSG00000261821			
+ENSG00000263612			
+ENSG00000264522	OTUD7B	OTU deubiquitinase 7B	protein-coding
+ENSG00000265194			
+ENSG00000266446			
+ENSG00000266472	MRPS21	mitochondrial ribosomal protein S21	protein-coding
+ENSG00000266922			
+ENSG00000266936			
+ENSG00000266950			
+ENSG00000267048			
+ENSG00000267082	DOCK6-AS1	DOCK6 antisense RNA 1	
+ENSG00000267089			
+ENSG00000267100	ILF3-DT	ILF3 divergent transcript	ncRNA
+ENSG00000267106	ZNF561-AS1	ZNF561 antisense RNA 1	ncRNA
+ENSG00000267174	TSPAN16-AS1	TSPAN16 antisense RNA 1	
+ENSG00000267197			
+ENSG00000267274			
+ENSG00000267277			
+ENSG00000267289	PIN1-DT	PIN1 divergent transcript	ncRNA
+ENSG00000267387			
+ENSG00000267534	S1PR2	sphingosine-1-phosphate receptor 2	protein-coding
+ENSG00000267612			
+ENSG00000267650			
+ENSG00000267673	FDX2	ferredoxin 2	protein-coding
+ENSG00000267852	ARHGEF18-AS1	ARHGEF18 antisense RNA 1	
+ENSG00000267855	NDUFA7	NADH:ubiquinone oxidoreductase subunit A7	protein-coding
+ENSG00000267939	LOC105372266	uncharacterized LOC105372266	ncRNA
+ENSG00000267986	ADAMTS10-AS1	ADAMTS10 antisense RNA 1	
+ENSG00000268204			
+ENSG00000268218			
+ENSG00000268288			
+ENSG00000268931			
+ENSG00000269038	SF1-DT	SF1 divergent transcript	
+ENSG00000269300			
+ENSG00000269386	RAB11B-AS1	RAB11B antisense RNA 1	ncRNA
+ENSG00000269489			
+ENSG00000269560			
+ENSG00000269621			
+ENSG00000269713	NBPF9	NBPF member 9	protein-coding
+ENSG00000269755			
+ENSG00000269901			
+ENSG00000269921			
+ENSG00000269934	LOC124904535	uncharacterized LOC124904535	ncRNA
+ENSG00000269949			
+ENSG00000270006	C16orf95-DT	C16orf95 divergent transcript	ncRNA
+ENSG00000270011	ZNF559-ZNF177	ZNF559-ZNF177 readthrough	protein-coding
+ENSG00000270060			
+ENSG00000270083			
+ENSG00000270104			
+ENSG00000270110	OBSCN-AS2	OBSCN antisense RNA 2	
+ENSG00000270127			
+ENSG00000270175			
+ENSG00000270629	NBPF14	NBPF member 14	protein-coding
+ENSG00000271151			
+ENSG00000271228			
+ENSG00000271380	PYGO2-AS1	PYGO2 and SHC1 antisense RNA 1	
+ENSG00000271643	PDCD6IP-DT	PDCD6IP divergent transcript	ncRNA
+ENSG00000271698			
+ENSG00000271717			
+ENSG00000271825			
+ENSG00000271833			
+ENSG00000271858	LOC101928965	uncharacterized LOC101928965	ncRNA
+ENSG00000271996			
+ENSG00000272078	CASZ1-AS1	CASZ1 antisense RNA 1	
+ENSG00000272115			
+ENSG00000272172			
+ENSG00000272180			
+ENSG00000272361			
+ENSG00000272381	LINC02664	long independently transcribed non-coding RNA 2664	ncRNA
+ENSG00000272428			
+ENSG00000272434			
+ENSG00000272537	LOC105375168	uncharacterized LOC105375168	ncRNA
+ENSG00000272582			
+ENSG00000272606	PPP4R3B-DT	PPP4R3B divergent transcript	ncRNA
+ENSG00000272620	AFAP1-AS1	AFAP1 antisense RNA 1	ncRNA
+ENSG00000272654	JTB-DT	JTB divergent transcript	ncRNA
+ENSG00000272669			
+ENSG00000272696			
+ENSG00000272716	SLC30A6-DT	SLC30A6 divergent transcript	ncRNA
+ENSG00000272720			
+ENSG00000272729			
+ENSG00000272754			
+ENSG00000272764			
+ENSG00000272768			
+ENSG00000272808	GCAWKR	gastric cancer associated WDR5 and KAT2A binding lncRNA	ncRNA
+ENSG00000272834	MRTFA-AS2	MRTFA antisense RNA 2	
+ENSG00000272861			
+ENSG00000272914			
+ENSG00000272969			
+ENSG00000272994	C2orf49-DT	C2orf49 divergent transcript	
+ENSG00000273002	ARHGEF2-AS2	ARHGEF2 antisense RNA 2	ncRNA
+ENSG00000273026			
+ENSG00000273045	C2orf15	chromosome 2 open reading frame 15	protein-coding
+ENSG00000273076			
+ENSG00000273096			
+ENSG00000273113			
+ENSG00000273155			
+ENSG00000273165			
+ENSG00000273186			
+ENSG00000273214			
+ENSG00000273249	WDR5-DT	WDR5 divergent transcript	
+ENSG00000273258			
+ENSG00000273259			
+ENSG00000273267			
+ENSG00000273293			
+ENSG00000273306			
+ENSG00000273356	LINC02019	long intergenic non-protein coding RNA 2019	
+ENSG00000273361			
+ENSG00000273419			
+ENSG00000273424			
+ENSG00000273473			
+ENSG00000273599			
+ENSG00000273899	NOL12	nucleolar protein 12	protein-coding
+ENSG00000274159			
+ENSG00000274265			
+ENSG00000274294			
+ENSG00000275052	PPP4R3B	protein phosphatase 4 regulatory subunit 3B	protein-coding
+ENSG00000275191			
+ENSG00000275632			
+ENSG00000275645	NEIL1-AS1	NEIL1 antisense RNA 1	
+ENSG00000275734			
+ENSG00000276334			
+ENSG00000276337			
+ENSG00000276517			
+ENSG00000277007			
+ENSG00000277368			
+ENSG00000277443	MARCKS	myristoylated alanine rich protein kinase C substrate	protein-coding
+ENSG00000277494	GPIHBP1	glycosylphosphatidylinositol anchored high density lipoprotein binding protein 1	protein-coding
+ENSG00000277504			
+ENSG00000277587			
+ENSG00000277639	CHD9NB	CHD9 neighbor	protein-coding
+ENSG00000277987	LINC02351	long independently transcribed non-coding RNA 2351	ncRNA
+ENSG00000278022			
+ENSG00000278192			
+ENSG00000278341			
+ENSG00000278396			
+ENSG00000278456			
+ENSG00000278611	ZNF426-DT	ZNF426 divergent transcript	ncRNA
+ENSG00000278685	DRC11L	dynein regulatory complex subunit 11 like	protein-coding
+ENSG00000278831			
+ENSG00000279232			
+ENSG00000279571			
+ENSG00000279738			
+ENSG00000279833	CBX7-AS1	CBX7 antisense RNA 1	
+ENSG00000280382			
+ENSG00000281183	NPTN-IT1	NPTN intronic transcript 1	ncRNA
+ENSG00000281358	RASSF1-AS1	RASSF1 antisense RNA 1	ncRNA
+ENSG00000281538			
+ENSG00000281691	RBM5-AS1	RBM5 antisense RNA 1	ncRNA
+ENSG00000282386			
+ENSG00000282787			
+ENSG00000282849	LOC124900414	uncharacterized LOC124900414	ncRNA
+ENSG00000282977	PCBP2-OT1	PCBP2 overlapping transcript 1	ncRNA
+ENSG00000283108			
+ENSG00000283536	LOC122455340	uncharacterized LOC122455340	protein-coding
+ENSG00000283766			
+ENSG00000283900	TPTEP2-CSNK1E	TPTEP2-CSNK1E readthrough	protein-coding
+ENSG00000283982	LOC101929563	uncharacterized LOC101929563	ncRNA
+ENSG00000283992	SLURP2	secreted LY6/PLAUR domain containing 2	protein-coding
+ENSG00000284505	LYNX1-SLURP2	LYNX1-SLURP2 readthrough	protein-coding
+ENSG00000284633			
+ENSG00000284642			
+ENSG00000284652			
+ENSG00000284691	LOC728743	zinc finger domain-containing protein LOC728743	protein-coding
+ENSG00000284693	LINC02606	long independently transcribed non-coding RNA 2606	ncRNA
+ENSG00000284716			
+ENSG00000284735			
+ENSG00000284738	LOC101928059	uncharacterized LOC101928059	ncRNA
+ENSG00000284747			
+ENSG00000285090	COL1A2-AS1	COL1A2 antisense RNA 1	ncRNA
+ENSG00000285184			
+ENSG00000285292	ABCF2-H2BK1	ABCF2-H2BK1 readthrough	protein-coding
+ENSG00000285480	H2BK1	H2B.K variant histone 1	protein-coding
+ENSG00000285533	RELA-DT	RELA divergent transcript	ncRNA
+ENSG00000285554	LINC02988	long intergenic non-protein coding RNA 2988	
+ENSG00000285577			
+ENSG00000285599			
+ENSG00000285641			
+ENSG00000285651			
+ENSG00000285692			
+ENSG00000285701			
+ENSG00000285964	LOC107986821	uncharacterized LOC107986821	ncRNA
+ENSG00000286019	NOTCH2NLB	notch 2 N-terminal like B	protein-coding
+ENSG00000286132			
+ENSG00000286138			
+ENSG00000286196			
+ENSG00000286219	NOTCH2NLC	notch 2 N-terminal like C	protein-coding
+ENSG00000286264	LOC114841035	uncharacterized LOC114841035	protein-coding
+ENSG00000286344	LINC02641	long independently transcribed non-coding RNA 2641	ncRNA
+ENSG00000286389	LOC105373289	uncharacterized LOC105373289	ncRNA
+ENSG00000286485			
+ENSG00000286502	LOC124902301	uncharacterized LOC124902301	ncRNA
+ENSG00000286588			
+ENSG00000286659			
+ENSG00000286663			
+ENSG00000286681			
+ENSG00000286688			
+ENSG00000286694			
+ENSG00000286696			
+ENSG00000286718	LOC105379839	uncharacterized LOC105379839	ncRNA
+ENSG00000286912			
+ENSG00000287049			
+ENSG00000287097	LOC107986639	uncharacterized LOC107986639	ncRNA
+ENSG00000287104			
+ENSG00000287117			
+ENSG00000287155			
+ENSG00000287205			
+ENSG00000287219			
+ENSG00000287222			
+ENSG00000287236			
+ENSG00000287259	LOC124904530	uncharacterized LOC124904530	ncRNA
+ENSG00000287275			
+ENSG00000287294			
+ENSG00000287315	LOC101927401	uncharacterized LOC101927401	ncRNA
+ENSG00000287351			
+ENSG00000287382	EXOC1-AS1	EXOC1 antisense RNA 1	ncRNA
+ENSG00000287402	LOC105376473	uncharacterized LOC105376473	ncRNA
+ENSG00000287543			
+ENSG00000287566	LOC105376380	uncharacterized LOC105376380	ncRNA
+ENSG00000287574			
+ENSG00000287576			
+ENSG00000287627			
+ENSG00000287676			
+ENSG00000287727			
+ENSG00000287799			
+ENSG00000287814	LOC105377727	uncharacterized LOC105377727	ncRNA
+ENSG00000287839			
+ENSG00000287892			
+ENSG00000287895			
+ENSG00000287917	LOC105369344	uncharacterized LOC105369344	ncRNA
+ENSG00000287926			
+ENSG00000287960	LOC105372268	uncharacterized LOC105372268	ncRNA
+ENSG00000287971			
+ENSG00000287972			
+ENSG00000288018	LOC101929174	uncharacterized LOC101929174	ncRNA
+ENSG00000288021			
+ENSG00000288075	LOC105369250	uncharacterized LOC105369250	ncRNA
+ENSG00000288080	LOC105373973	uncharacterized LOC105373973	ncRNA
+ENSG00000288096			
+ENSG00000288560			
+ENSG00000288663			
+ENSG00000288746			
+ENSG00000288757			
+ENSG00000288799			
+ENSG00000288825	H2AC18	H2A clustered histone 18	protein-coding
+ENSG00000288852			
+ENSG00000288859	H2AC19	H2A clustered histone 19	protein-coding
+ENSG00000288867	PPIAL4C	peptidylprolyl isomerase A like 4C	protein-coding
+ENSG00000288880	LOC112268239	uncharacterized LOC112268239	ncRNA
+ENSG00000288901			
+ENSG00000288916			
+ENSG00000288937			
+ENSG00000288989	LOC105376306	uncharacterized LOC105376306	ncRNA
+ENSG00000289041			
+ENSG00000289043			
+ENSG00000289052			
+ENSG00000289077			
+ENSG00000289151			
+ENSG00000289154			
+ENSG00000289161	LOC100310756	uncharacterized LOC100310756	ncRNA
+ENSG00000289189			
+ENSG00000289251			
+ENSG00000289259			
+ENSG00000289280			
+ENSG00000289285			
+ENSG00000289288			
+ENSG00000289292			
+ENSG00000289296			
+ENSG00000289304			
+ENSG00000289336			
+ENSG00000289339			
+ENSG00000289376	LOC124901385	uncharacterized LOC124901385	ncRNA
+ENSG00000289393			
+ENSG00000289412	ZEBTR	ZEB1 transcriptional regulator RNA	
+ENSG00000289457			
+ENSG00000289460	LOC124909362	uncharacterized LOC124909362	ncRNA
+ENSG00000289470			
+ENSG00000289504			
+ENSG00000289555			
+ENSG00000289560			
+ENSG00000289606			
+ENSG00000047936	ROS1	ROS proto-oncogene 1, receptor tyrosine kinase	protein-coding
+ENSG00000066279	ASPM	assembly factor for spindle microtubules	protein-coding
+ENSG00000106689	LHX2	LIM homeobox 2	protein-coding
+ENSG00000107105	ELAVL2	ELAV like RNA binding protein 2	protein-coding
+ENSG00000118193	KIF14	kinesin family member 14	protein-coding
+ENSG00000123364	HOXC13	homeobox C13	protein-coding
+ENSG00000128714	HOXD13	homeobox D13	protein-coding
+ENSG00000129354	AP1M2	adaptor related protein complex 1 subunit mu 2	protein-coding
+ENSG00000132010	ZNF20	zinc finger protein 20	protein-coding
+ENSG00000144191	CNGA3	cyclic nucleotide gated channel subunit alpha 3	protein-coding
+ENSG00000144285	SCN1A	sodium voltage-gated channel alpha subunit 1	protein-coding
+ENSG00000144583	MARCHF4	membrane associated ring-CH-type finger 4	protein-coding
+ENSG00000149798	CDC42EP2	CDC42 effector protein 2	protein-coding
+ENSG00000160973	FOXH1	forkhead box H1	protein-coding
+ENSG00000163202	LCE3D	late cornified envelope 3D	protein-coding
+ENSG00000163207	IVL	involucrin	protein-coding
+ENSG00000171017	LRRC8E	leucine rich repeat containing 8 VRAC subunit E	protein-coding
+ENSG00000171889	MIR31HG	MIR31 host gene	ncRNA
+ENSG00000173237	C11orf86	chromosome 11 open reading frame 86	protein-coding
+ENSG00000176842	IRX5	iroquois homeobox 5	protein-coding
+ENSG00000179292	TMEM151A	transmembrane protein 151A	protein-coding
+ENSG00000184995	IFNE	interferon epsilon	protein-coding
+ENSG00000185966	LCE3E	late cornified envelope 3E	protein-coding
+ENSG00000187045	TMPRSS6	transmembrane serine protease 6	protein-coding
+ENSG00000187173	LCE2A	late cornified envelope 2A	protein-coding
+ENSG00000198028	ZNF560	zinc finger protein 560	protein-coding
+ENSG00000198914	POU3F3	POU class 3 homeobox 3	protein-coding
+ENSG00000203499	IQANK1	IQ motif and ankyrin repeat containing 1	protein-coding
+ENSG00000203721	LINC00862	long independently transcribed non-coding RNA 862	ncRNA
+ENSG00000203786	KPRP	keratinocyte proline rich protein	protein-coding
+ENSG00000215692			
+ENSG00000215853	RPTN	repetin	protein-coding
+ENSG00000222000			
+ENSG00000223586	LINC01312	long intergenic non-protein coding RNA 1312	
+ENSG00000224017	LINC01449	long independently transcribed non-coding RNA 1449	ncRNA
+ENSG00000225269	LINC00705	long independently transcribed non-coding RNA 705	ncRNA
+ENSG00000227954	TARID	TCF21 antisense RNA inducing promoter demethylation	ncRNA
+ENSG00000228528			
+ENSG00000228675			
+ENSG00000229743	LINC01159	long independently transcribed non-coding RNA 1159	ncRNA
+ENSG00000230623			
+ENSG00000230943	LINC02541	long independently transcribed non-coding RNA 2541	ncRNA
+ENSG00000231092			
+ENSG00000231298	MANCR	mitotically associated long non coding RNA	ncRNA
+ENSG00000231453	LINC01305	long independently transcribed non-coding RNA 1305	ncRNA
+ENSG00000233639	PANTR1	POU3F3 adjacent non-coding transcript 1	ncRNA
+ENSG00000234155	LINC02535	long independently transcribed non-coding RNA 2535	ncRNA
+ENSG00000234695	TFPI2-DT	TFPI2 divergent transcript	
+ENSG00000235180	LINC00601	long independently transcribed non-coding RNA 601	ncRNA
+ENSG00000235237	IL2RB-AS1	IL2RB and C1QTNF6 antisense RNA 1	
+ENSG00000236921			
+ENSG00000240386	LCE1F	late cornified envelope 1F	protein-coding
+ENSG00000240498	CDKN2B-AS1	CDKN2B and CDKN2A antisense cis and trans regulatory RNA 1	ncRNA
+ENSG00000242147	LASTR	lncRNA associated with SART3 regulation of splicing	ncRNA
+ENSG00000247311			
+ENSG00000249641	HOXC13-AS	HOXC13 antisense RNA	ncRNA
+ENSG00000250634	LINC01182	long independently transcribed non-coding RNA 1182	ncRNA
+ENSG00000251151	HOXC-AS3	HOXC cluster antisense RNA 3	
+ENSG00000254501			
+ENSG00000255007	LINC02489	long intergenic non-protein coding RNA 2489	
+ENSG00000255429			
+ENSG00000257596	SCAT2	S-phase cancer associated transcript 2	ncRNA
+ENSG00000259711			
+ENSG00000260001	TGFBR3L	transforming growth factor beta receptor 3 like	protein-coding
+ENSG00000260420	LINC02182	long intergenic non-protein coding RNA 2182	
+ENSG00000260498			
+ENSG00000260500			
+ENSG00000261327	LOC105371401	uncharacterized LOC105371401	ncRNA
+ENSG00000261546			
+ENSG00000269707			
+ENSG00000270882	H4C14	H4 clustered histone 14	protein-coding
+ENSG00000285816			
+ENSG00000286069	LINC03233	long independently transcribed non-coding RNA 3233	ncRNA
+ENSG00000286887			
+ENSG00000287023			
+ENSG00000287175			
+ENSG00000287326	LOC112267914	uncharacterized LOC112267914	ncRNA
+ENSG00000288106			
+ENSG00000288585			
+ENSG00000288719			
+ENSG00000288997			
+ENSG00000289198			
+ENSG00000289498			
+ENSG00000002726	AOC1	amine oxidase copper containing 1	protein-coding
+ENSG00000093134	VNN3P	vanin 3, pseudogene	
+ENSG00000100721	TCL1A	TCL1 family AKT coactivator A	protein-coding
+ENSG00000103460	TOX3	TOX high mobility group box family member 3	protein-coding
+ENSG00000105371	ICAM4	intercellular adhesion molecule 4 (Landsteiner-Wiener blood group)	protein-coding
+ENSG00000118733	OLFM3	olfactomedin 3	protein-coding
+ENSG00000143355	LHX9	LIM homeobox 9	protein-coding
+ENSG00000148204	CRB2	crumbs cell polarity complex component 2	protein-coding
+ENSG00000164708	PGAM2	phosphoglycerate mutase 2	protein-coding
+ENSG00000170099	SERPINA6	serpin family A member 6	protein-coding
+ENSG00000170162	VGLL2	vestigial like family member 2	protein-coding
+ENSG00000172551	MUCL1	mucin like 1	protein-coding
+ENSG00000182759	MAFA	MAF bZIP transcription factor A	protein-coding
+ENSG00000185640	KRT79	keratin 79	protein-coding
+ENSG00000187024	PTRH1	peptidyl-tRNA hydrolase 1 homolog	protein-coding
+ENSG00000204099	NEU4	neuraminidase 4	protein-coding
+ENSG00000215612	HMX1	H6 family homeobox 1	protein-coding
+ENSG00000225794			
+ENSG00000228382	ITPKB-IT1	ITPKB intronic transcript 1	ncRNA
+ENSG00000228488			
+ENSG00000228495	LINC01013	long independently transcribed non-coding RNA 1013	ncRNA
+ENSG00000228679			
+ENSG00000229664	IL2RA-AS1	IL2RA antisense RNA 1	
+ENSG00000231505			
+ENSG00000231880			
+ENSG00000233222			
+ENSG00000233875			
+ENSG00000234169	LINC01868	long intergenic non-protein coding RNA 1868	
+ENSG00000235522	NCK2-AS1	NCK2 antisense RNA 1	
+ENSG00000236700	LINC01010	long independently transcribed non-coding RNA 1010	ncRNA
+ENSG00000242048	PRKAG2-AS2	PRKAG2 antisense RNA 2	ncRNA
+ENSG00000243613			
+ENSG00000244380			
+ENSG00000244491			
+ENSG00000246095	LINC01096	long intergenic non-protein coding RNA 1096	
+ENSG00000249222	ATP5MGL	ATP synthase membrane subunit g like	protein-coding
+ENSG00000250274	LOC100128059	uncharacterized LOC100128059	ncRNA
+ENSG00000254126	CD8B2	CD8B family member 2	protein-coding
+ENSG00000254295			
+ENSG00000254402	LRRC24	leucine rich repeat containing 24	protein-coding
+ENSG00000254452			
+ENSG00000255173			
+ENSG00000256357	LOC105370635	uncharacterized LOC105370635	ncRNA
+ENSG00000259357	CERS2-AS1	CERS2 antisense RNA 1	
+ENSG00000259813			
+ENSG00000260166			
+ENSG00000260460			
+ENSG00000260469	INSYN1-AS1	INSYN1 antisense RNA 1	
+ENSG00000265393			
+ENSG00000266978	LIMASI	lncRNA inflammatory and mucous response associated, antisense to ICAM1	
+ENSG00000267607	ICAM4-AS1	ICAM4 antisense RNA 1	ncRNA
+ENSG00000268149	MAP2K7-AS1	MAP2K7 antisense RNA 1	
+ENSG00000268618			
+ENSG00000269371			
+ENSG00000270022			
+ENSG00000270072			
+ENSG00000272139			
+ENSG00000272149			
+ENSG00000273003	ARL2-SNX15	ARL2-SNX15 readthrough (NMD candidate)	ncRNA
+ENSG00000273110			
+ENSG00000274139			
+ENSG00000274425			
+ENSG00000283579			
+ENSG00000285446			
+ENSG00000287064			
+ENSG00000287821			
+ENSG00000287832			
+ENSG00000288737			
+ENSG00000288995			
+ENSG00000289170			
+ENSG00000289403			

@@ -46,7 +46,7 @@ The analysis was run in interactive cells, one dataset at a time; `run_coloc_cts
 | `results/CTS_coloc_FinnGen_13datasets.csv.gz` | All 28,583 gene–dataset tests, FinnGen |
 | `results/CTS_coloc_UKB_13datasets.csv.gz` | Same tests, UK Biobank |
 | `results/CTS_145_pairs_replication.csv` | 145 discovery pairs (PP.H4 > 0.8) with UK Biobank PP.H4 and SMR direction |
-| `results/CTS_SuSiE_coloc*.csv` | SuSiE-coloc for 16 pairs |
+| `results/CTS_SuSiE_coloc*.csv` | SuSiE-coloc for 20 pairs (all seven replicated loci) |
 | `results/CTS_gene_tissue_summary.csv`, `CTS_replication_UKB_summary.csv` | Summaries |
 
 ## License

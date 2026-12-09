@@ -15,9 +15,13 @@ PAIRS = [  # (lead, gene symbol, eQTL dataset)
     ("rs550881955", "PLEC", "GTEx_artery_tibial"), ("rs11601767", "LTBP3", "GTEx_nerve_tibial"),
     ("rs9790523", "CLOCK", "GTEx_nerve_tibial"), ("rs371683123", "HOXC-AS1", "GTEx_adipose_subcutaneous"),
     ("rs28381986", "MTERF4", "GTEx_nerve_tibial"), ("rs11272058", "RNF123", "GTEx_fibroblast"),
-    ("rs847158", "HOXD11", "GENCORD_fibroblast")]
+    ("rs847158", "HOXD11", "GENCORD_fibroblast"),
+    # added in revision
+    ("rs13077048", "ZBTB38", "GTEx_adipose_subcutaneous"), ("rs13077048", "ZBTB38", "GTEx_blood"),
+    ("rs11205277", "MTMR11", "GTEx_adipose_subcutaneous"), ("rs73165545", "AOC1", "GTEx_thyroid")]
 N_EQTL = {"GTEx_nerve_tibial": 532, "GTEx_fibroblast": 483, "GTEx_adipose_subcutaneous": 581, "GENCORD_fibroblast": 186,
-          "GTEx_skin_sun_exposed": 602, "GTEx_artery_tibial": 584}
+          "GTEx_skin_sun_exposed": 602, "GTEx_artery_tibial": 584,
+          "GTEx_blood": 670, "GTEx_thyroid": 574}
 ncase, nctrl = NG["FinnGen_CTS"]
 N1 = 4 / (1 / ncase + 1 / nctrl); S1 = ncase / (ncase + nctrl)
 sym = pd.read_csv(U + "gene_symbols.tsv", sep="\t").dropna(subset=["symbol"]).drop_duplicates("symbol").set_index("symbol")["gene_id"]

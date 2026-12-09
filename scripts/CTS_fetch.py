@@ -289,7 +289,8 @@ def step_eqtl():
 KG38 = "https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000_genomes_project/release/20190312_biallelic_SNV_and_INDEL"
 # loci for SuSiE-coloc: colocalizing in >= 1 tissue with a gene of interest
 LD_LOCI = ["rs11039297", "rs5011018", "rs550881955", "rs258341", "rs3791679", "rs4886776", "rs371683123",
-           "rs11601767", "rs11272058", "rs28381986", "rs847158", "rs143062905", "rs9790523", "rs2061708", "rs72755233"]
+           "rs11601767", "rs11272058", "rs28381986", "rs847158", "rs143062905", "rs9790523", "rs2061708", "rs72755233",
+           "rs13077048", "rs11205277", "rs73165545"]  # added in revision: ZBTB38, MTMR11, AOC1
 
 def step_ld():
     """1000 Genomes phase 3 (GRCh38, biallelic) EUR genotypes, +/-500 kb of the lead, FinnGen-matched SNPs -> SuSiE LD"""

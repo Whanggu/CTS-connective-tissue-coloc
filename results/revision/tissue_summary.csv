@@ -1,0 +1,14 @@
+dataset,genes,tests,eGenes_p1e-5,loci_both,loci_coloc,loci_suggestive,cand_tested,cand_eQTL
+GENCORD_fibroblast,1880,2074,158,42,6,9,62,18
+GTEx_adipose_subcutaneous,2177,2386,418,55,12,21,68,33
+GTEx_artery_tibial,2051,2245,371,51,11,15,66,30
+GTEx_blood,1657,1825,305,48,8,10,53,27
+GTEx_fibroblast,1918,2107,383,53,11,11,66,29
+GTEx_muscle,1869,2054,361,58,7,14,65,27
+GTEx_nerve_tibial,2268,2489,484,56,9,17,68,32
+GTEx_skin_not_sun_exposed,2256,2470,369,54,11,15,68,26
+GTEx_skin_sun_exposed,2247,2459,438,56,10,18,70,28
+GTEx_thyroid,2270,2484,477,57,13,17,69,32
+Schwartzentruber_sensory_neuron,2064,2263,44,19,0,9,64,3
+Steinberg_cartilage_low_grade,1677,1833,35,18,0,1,62,1
+Steinberg_synovium,1737,1894,45,18,3,5,64,3

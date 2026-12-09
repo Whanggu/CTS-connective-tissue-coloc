@@ -1,0 +1,14 @@
+dataset,p12=1e-06,p12=5e-06,p12=1e-05,p12=5e-05
+GENCORD_fibroblast,0,4,6,14
+GTEx_adipose_subcutaneous,2,7,12,26
+GTEx_artery_tibial,2,9,11,24
+GTEx_blood,2,6,8,15
+GTEx_fibroblast,2,9,11,23
+GTEx_muscle,1,3,7,22
+GTEx_nerve_tibial,1,7,9,24
+GTEx_skin_not_sun_exposed,3,7,11,22
+GTEx_skin_sun_exposed,2,9,10,24
+GTEx_thyroid,2,12,13,26
+Schwartzentruber_sensory_neuron,0,0,0,12
+Steinberg_cartilage_low_grade,0,0,0,1
+Steinberg_synovium,0,2,3,9

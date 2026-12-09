@@ -37,7 +37,7 @@ CTS_CACHE=.cache/cts Rscript scripts/susie_cts.R
 
 `scripts/cts_core.py` holds the shared functions (coloc ABF, SMR, harmonisation). Priors: p1 = p2 = 1e-4, p12 = 1e-5; prior effect SD 0.2 (GWAS), 0.15 (eQTL). PP.H4 > 0.8 = colocalization. UK Biobank BOLT-LMM effects are converted to approximate log-OR by dividing by μ(1 − μ), μ = 0.031.
 
-The analysis was run in interactive cells, one dataset at a time; `run_coloc_cts.py` is the same loop as a script. `scripts/figures/` holds the code that drew Figures 1–3.
+The analysis was run in interactive cells, one dataset at a time; `run_coloc_cts.py` is the same loop as a script. `scripts/revision_analyses.py` reproduces the revision analyses (tissue power comparison, prior sensitivity for p12 = 1e-6 to 5e-5, locus-level replication and reasons for non-replication) from the result tables and writes `results/revision/`. `scripts/figures/` holds the code for the original figures; the revised Figures 1–4 in `figures/` were drawn from the same result tables.
 
 ## Results
 

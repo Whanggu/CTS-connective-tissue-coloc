@@ -1,6 +1,6 @@
 # CTS nerve vs connective-tissue colocalization
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990289.svg)](https://doi.org/10.5281/zenodo.24990289)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25366205.svg)](https://doi.org/10.5281/zenodo.25366205)
 
 Code and results for **"Carpal tunnel syndrome risk loci act through gene expression in connective tissue rather than sensory neurons: a two-cohort colocalization study"** (Jong Seok Bae, Kangdong Sacred Heart Hospital, Hallym University).
 

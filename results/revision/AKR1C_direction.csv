@@ -1,0 +1,12 @@
+gene,dataset,gwas_top_pos,dir_at_gwas_top,z_eqtl,z_gwas,b_smr_top_eqtl,top_eqtl_pos
+AKR1C2,GTEx_nerve_tibial,4943069,1.0,7.92,7.61,0.152,4936552
+AKR1C2,GTEx_fibroblast,4943069,1.0,11.09,7.61,0.122,5001312
+AKR1C1,GTEx_fibroblast,4943069,-1.0,-5.51,7.61,-0.324,4989436
+AKR1C2,Steinberg_synovium,4943069,1.0,6.05,7.61,0.065,4954257
+AKR1C2,GTEx_skin_sun_exposed,4943069,1.0,11.45,7.61,0.105,5001312
+AKR1C2,GTEx_skin_not_sun_exposed,4943069,1.0,9.18,7.61,0.123,4923351
+AKR1C2,GTEx_artery_tibial,4943069,1.0,9.08,7.61,0.128,5001312
+AKR1C1,GTEx_artery_tibial,4943069,-1.0,-4.2,7.61,-0.293,4913510
+AKR1C2,GTEx_thyroid,4943069,1.0,9.9,7.61,0.118,4923351
+AKR1C2,GTEx_blood,4943069,1.0,7.87,7.61,0.175,4967547
+AKR1C1,GTEx_blood,4943069,1.0,13.03,7.61,0.107,5001312

@@ -52,3 +52,9 @@ The analysis was run in interactive cells, one dataset at a time; `run_coloc_cts
 ## License
 
 MIT (code). Input data remain under the terms of their original providers.
+
+## Second revision (v1.2.0)
+
+- `scripts/revision2_analyses.py`: per-dataset colocalization proportions with exact confidence intervals and paired comparison with sensory neurons (replacing the pooled Fisher test), gene-level nerve–mesenchymal overlap, prior-robustness tiers, UK Biobank effect-scale and ±250 kb window sensitivity, and *AKR1C1*/*AKR1C2* direction at the top GWAS variant.
+- `scripts/prep_susie_cts.py` and `scripts/susie_cts.R`: SuSiE-coloc extended to 36 pairs (all replicated pairs and tibial nerve pairs), with per-credible-set diagnostics (`results/CTS_SuSiE_credible_set_diagnostics.csv`).
+- `results/revision/`: tables behind Tables S4 and S6–S9 and Data S1.

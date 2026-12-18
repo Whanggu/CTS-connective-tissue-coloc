@@ -3,6 +3,15 @@ suppressMessages({library(coloc); library(susieR); library(data.table)})
 cd <- file.path(Sys.getenv("CTS_CACHE", ".cache/cts"), "susie")   # written by prep_susie_cts.py
 idx <- fread(file.path(cd, "index.csv"))
 out <- list(); detail <- list()
+csdiag <- function(S, pr, trait) {
+  if (is.null(S)) return(data.table(pair = pr, trait = trait, cs = NA, size = NA, lead = NA, lead_pip = NA, min_abs_corr = NA, mean_abs_corr = NA, converged = NA))
+  if (!length(S$sets$cs)) return(data.table(pair = pr, trait = trait, cs = "none", size = 0L, lead = NA, lead_pip = NA, min_abs_corr = NA, mean_abs_corr = NA, converged = isTRUE(S$converged)))
+  rbindlist(lapply(names(S$sets$cs), function(k) { v <- S$sets$cs[[k]]; pip <- S$pip[v]; i <- which.max(pip)
+    data.table(pair = pr, trait = trait, cs = k, size = length(v), lead = names(S$pip)[v[i]], lead_pip = pip[i],
+               min_abs_corr = S$sets$purity[k, "min.abs.corr"], mean_abs_corr = S$sets$purity[k, "mean.abs.corr"], converged = isTRUE(S$converged)) }))
+}
+diags <- list()
+
 for (i in seq_len(nrow(idx))) {
   pr <- idx$pair[i]
   d <- fread(file.path(cd, idx$file[i]))
@@ -14,6 +23,7 @@ for (i in seq_len(nrow(idx))) {
   abf <- suppressMessages(coloc.abf(D1[c("beta", "varbeta", "type", "s", "snp")], if (D2$type == "quant") D2[c("beta", "varbeta", "type", "sdY", "snp")] else D2[c("beta", "varbeta", "type", "s", "snp")], p12 = 1e-5))$summary
   S1 <- tryCatch(suppressMessages(runsusie(D1, repeat_until_convergence = FALSE, maxit = 1000)), error = function(e) {message(pr, " S1: ", conditionMessage(e)); NULL})
   S2 <- tryCatch(suppressMessages(runsusie(D2, repeat_until_convergence = FALSE, maxit = 1000)), error = function(e) {message(pr, " S2: ", conditionMessage(e)); NULL})
+  diags[[length(diags) + 1]] <- csdiag(S1, pr, "GWAS"); diags[[length(diags) + 1]] <- csdiag(S2, pr, "eQTL")
   n1 <- if (is.null(S1)) NA else length(S1$sets$cs); n2 <- if (is.null(S2)) NA else length(S2$sets$cs)
   z1 <- d$b1 / sqrt(d$v1)
   kr <- tryCatch(kriging_rss(z1, R, n = idx$N1[i])$conditional_dist, error = function(e) NULL)
@@ -34,5 +44,6 @@ for (i in seq_len(nrow(idx))) {
 res <- rbindlist(out)
 dir.create("results", showWarnings = FALSE)
 fwrite(res, "results/CTS_SuSiE_coloc.csv")
+fwrite(rbindlist(diags, fill = TRUE), "results/CTS_SuSiE_credible_set_diagnostics.csv")
 if (length(detail)) fwrite(rbindlist(detail, fill = TRUE), "results/CTS_SuSiE_coloc_credible_set_pairs.csv")
 print(res[, .(pair, n_snps, abf_PP_H4, n_cs_GWAS, n_cs_trait2, susie_n_cs_pairs, susie_max_PP_H4, susie_PP_H3_at_max, hit_GWAS, hit_trait2, gwas_ld_outliers)], digits = 3)

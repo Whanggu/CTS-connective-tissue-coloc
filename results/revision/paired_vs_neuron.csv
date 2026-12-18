@@ -1,0 +1,13 @@
+dataset,shared_loci,coloc_dataset,coloc_neuron,only_dataset,only_neuron,p_mcnemar_exact
+GTEx_thyroid,19,8,0,8,0,0.0078125
+GTEx_fibroblast,17,6,0,6,0,0.03125
+GTEx_muscle,19,5,0,5,0,0.0625
+GTEx_artery_tibial,19,5,0,5,0,0.0625
+GTEx_skin_not_sun_exposed,19,4,0,4,0,0.125
+GTEx_adipose_subcutaneous,19,4,0,4,0,0.125
+GTEx_blood,18,3,0,3,0,0.25
+GENCORD_fibroblast,16,3,0,3,0,0.25
+GTEx_nerve_tibial,19,3,0,3,0,0.25
+GTEx_skin_sun_exposed,19,3,0,3,0,0.25
+Steinberg_synovium,10,2,0,2,0,0.5
+Steinberg_cartilage_low_grade,11,0,0,0,0,1.0
